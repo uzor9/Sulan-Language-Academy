@@ -57,8 +57,23 @@ frequencyLabel: "How often would you like to have lessons?",
 selectFrequency: "Select lesson frequency",
 onceWeekly: "Once per week",
 twiceWeekly: "Twice per week",
-threePlusWeekly: "3+ times per week",
+threeWeekly: "3 times per week",
+fourPlusWeekly: "4 times per week",
 notSure: "I'm not sure yet",
+
+pricingTitle: "Your Lesson Pricing",
+pricingCountry: "Country",
+pricingCurrency: "Currency",
+pricePerLesson: "Price per lesson",
+fourWeekPackage: "Four-week package",
+estimatedPricing: "Estimated pricing. Final price will be confirmed by Sulan.",
+exchangeRateDate: "Exchange rate date",
+requestQuote: "Request a quote",
+selectPricingOptions: "Select your country and lesson frequency to view your pricing.",
+calculatingPricing: "Calculating pricing...",
+pricingUnavailable: "Pricing is temporarily unavailable. Please try again.",
+selectCountry: "Select your country",
+confirmedRegionalPricing: "Confirmed regional pricing. Final price confirmed by Sulan.",
   },
 
   es: {
@@ -92,8 +107,23 @@ frequencyLabel: "¿Con qué frecuencia te gustaría tener clases?",
 selectFrequency: "Selecciona la frecuencia",
 onceWeekly: "Una vez por semana",
 twiceWeekly: "Dos veces por semana",
-threePlusWeekly: "3 o más veces por semana",
+threeWeekly: "3 veces por semana",
+fourPlusWeekly: "4 o más veces por semana",
 notSure: "Aún no estoy seguro/a",
+
+pricingTitle: "Precios de las clases",
+pricingCountry: "País",
+pricingCurrency: "Moneda",
+pricePerLesson: "Precio por clase",
+fourWeekPackage: "Paquete de cuatro semanas",
+estimatedPricing: "Precio estimado. Sulan confirmará el precio final.",
+exchangeRateDate: "Fecha del tipo de cambio",
+requestQuote: "Solicitar presupuesto",
+selectPricingOptions: "Selecciona tu país y la frecuencia de las clases para consultar los precios.",
+calculatingPricing: "Calculando precios...",
+pricingUnavailable: "Los precios no están disponibles temporalmente. Inténtalo de nuevo.",
+selectCountry: "Selecciona tu país",
+confirmedRegionalPricing: "Precio regional confirmado por Sulan.",
   },
 
   pt: {
@@ -127,9 +157,24 @@ frequencyLabel: "Com que frequência você gostaria de ter aulas?",
 selectFrequency: "Selecione a frequência",
 onceWeekly: "Uma vez por semana",
 twiceWeekly: "Duas vezes por semana",
-threePlusWeekly: "3 ou mais vezes por semana",
+threeWeekly: "3 vezes por semana",
+fourPlusWeekly: "4 ou mais vezes por semana",
 notSure: "Ainda não tenho certeza",
-  },
+
+pricingTitle: "Preços das aulas",
+pricingCountry: "País",
+pricingCurrency: "Moeda",
+pricePerLesson: "Preço por aula",
+fourWeekPackage: "Pacote de quatro semanas",
+estimatedPricing: "Preço estimado. O preço final será confirmado pela Sulan.",
+exchangeRateDate: "Data da taxa de câmbio",
+requestQuote: "Solicitar orçamento",
+selectPricingOptions: "Selecione seu país e a frequência das aulas para consultar os preços.",   
+calculatingPricing: "Calculando preços...",
+pricingUnavailable: "Os preços estão temporariamente indisponíveis. Tente novamente.",
+selectCountry: "Selecione seu país",
+confirmedRegionalPricing: "Preço regional confirmado pela Sulan.",
+ },
 
   zh: {
     title: "您正在申请{language}语言课程",
@@ -162,8 +207,23 @@ frequencyLabel: "您希望多久上一次课？",
 selectFrequency: "请选择上课频率",
 onceWeekly: "每周一次",
 twiceWeekly: "每周两次",
-threePlusWeekly: "每周三次或以上",
+threeWeekly: "每周三次",
+fourPlusWeekly: "每周四次或以上",
 notSure: "暂时不确定",
+
+pricingTitle: "课程价格",
+pricingCountry: "国家",
+pricingCurrency: "货币",
+pricePerLesson: "每节课价格",
+fourWeekPackage: "四周课程套餐",
+estimatedPricing: "以上价格为预估价格，最终价格将由 Sulan 确认。",
+exchangeRateDate: "汇率日期",
+requestQuote: "请联系我们获取报价",
+selectPricingOptions: "请选择您的国家和每周上课频率，以查看课程价格。",
+calculatingPricing: "正在计算价格...",
+pricingUnavailable: "价格暂时无法显示，请稍后重试。",
+selectCountry: "请选择您的国家",
+confirmedRegionalPricing: "Sulan 已确认的地区价格。",
   },
 
   fr: {
@@ -197,25 +257,56 @@ notSure: "暂时不确定",
     selectFrequency: "Sélectionnez la fréquence",
     onceWeekly: "Une fois par semaine",
     twiceWeekly: "Deux fois par semaine",
-    threePlusWeekly: "3 fois ou plus par semaine",
+    threeWeekly: "3 fois par semaine",
+    fourPlusWeekly: "4 fois ou plus par semaine",
     notSure: "Je ne suis pas encore sûr(e)",
+
+    pricingTitle: "Tarifs des cours",
+pricingCountry: "Pays",
+pricingCurrency: "Devise",
+pricePerLesson: "Prix par cours",
+fourWeekPackage: "Forfait de quatre semaines",
+estimatedPricing: "Prix estimé. Le tarif final sera confirmé par Sulan.",
+exchangeRateDate: "Date du taux de change",
+requestQuote: "Demander un devis",
+selectPricingOptions: "Sélectionnez votre pays et la fréquence des cours pour consulter les tarifs.",
+calculatingPricing: "Calcul en cours...",
+pricingUnavailable: "Les tarifs ne sont pas disponibles temporairement. Veuillez réessayer plus tard.",
+selectCountry: "Sélectionnez votre pays",
+confirmedRegionalPricing: "Tarif régional confirmé par Sulan.",
   }
 
 };
 
 
-// --------------------------------------------------
-// Translate enrollment page
-// --------------------------------------------------
+  // --------------------------------------------------
+  // Translate enrollment page
+  // --------------------------------------------------     
 
-function translateEnrollmentPage() {
+  function translateEnrollmentPage() {
 
-  const currentLanguage =
-    localStorage.getItem("language") || "en";
+    const currentLanguage =
+      localStorage.getItem("language") || "en";
 
-  const t =
-    enrollmentTranslations[currentLanguage] ||
-    enrollmentTranslations.en;
+    const t =
+      enrollmentTranslations[currentLanguage] ||
+      enrollmentTranslations.en;
+
+    // -------------------------
+// Pricing summary
+// -------------------------
+
+const pricingTitle = document.getElementById("pricingTitle");
+const pricingCountryLabel = document.getElementById("pricingCountryLabel");
+const pricingCurrencyLabel = document.getElementById("pricingCurrencyLabel");
+const pricePerLessonLabel = document.getElementById("pricePerLessonLabel");
+const fourWeekPackageLabel = document.getElementById("fourWeekPackageLabel");
+
+if (pricingTitle) pricingTitle.textContent = t.pricingTitle;
+if (pricingCountryLabel) pricingCountryLabel.textContent = t.pricingCountry + ":";
+if (pricingCurrencyLabel) pricingCurrencyLabel.textContent = t.pricingCurrency + ":";
+if (pricePerLessonLabel) pricePerLessonLabel.textContent = t.pricePerLesson + ":";
+if (fourWeekPackageLabel) fourWeekPackageLabel.textContent = t.fourWeekPackage + ":";
 
 
   // -------------------------
@@ -224,86 +315,38 @@ function translateEnrollmentPage() {
 
   if (selectedLanguage && enrollmentTitle) {
 
-    let translatedCourseLanguage = selectedLanguage;
-
-    if (currentLanguage === "es") {
-
-      if (selectedLanguage === "English") {
-        translatedCourseLanguage = "inglés";
-      }
-
-      if (selectedLanguage === "Spanish") {
-        translatedCourseLanguage = "español";
-      }
-
-      if (selectedLanguage === "Portuguese") {
-        translatedCourseLanguage = "portugués";
-      }
-
-      if (selectedLanguage === "French") {
-        translatedCourseLanguage = "francés";
-      }
-
-    }
-
-    if (currentLanguage === "pt") {
-
-      if (selectedLanguage === "English") {
-        translatedCourseLanguage = "inglês";
-      }
-
-      if (selectedLanguage === "Spanish") {
-        translatedCourseLanguage = "espanhol";
-      }
-
-      if (selectedLanguage === "Portuguese") {
-        translatedCourseLanguage = "português";
-      }
-
-      if (selectedLanguage === "French") {
-        translatedCourseLanguage = "francês";
-      }
-
-    }
-
-    if (currentLanguage === "zh") {
-
-      if (selectedLanguage === "English") {
-        translatedCourseLanguage = "英语";
-      }
-
-      if (selectedLanguage === "Spanish") {
-        translatedCourseLanguage = "西班牙语";
-      }
-
-      if (selectedLanguage === "Portuguese") {
-        translatedCourseLanguage = "葡萄牙语";
-      }
-
-      if (selectedLanguage === "French") {
-        translatedCourseLanguage = "法语";
-      }
-
-      if (currentLanguage === "fr") {
-
-  if (selectedLanguage === "English") {
-    translatedCourseLanguage = "anglais";
+    
+const courseLanguageNames = {
+  es: {
+    English: "inglés",
+    Spanish: "español",
+    Portuguese: "portugués",
+    French: "francés"
+  },
+  pt: {
+    English: "inglês",
+    Spanish: "espanhol",
+    Portuguese: "português",
+    French: "francês"
+  },
+  zh: {
+    English: "英语",
+    Spanish: "西班牙语",
+    Portuguese: "葡萄牙语",
+    French: "法语"
+  },
+  fr: {
+    English: "anglais",
+    Spanish: "espagnol",
+    Portuguese: "portugais",
+    French: "français"
   }
+};
 
-  if (selectedLanguage === "Spanish") {
-    translatedCourseLanguage = "espagnol";
-  }
+const translatedCourseLanguage =
+  courseLanguageNames[currentLanguage]?.[selectedLanguage] ||
+  selectedLanguage;
 
-  if (selectedLanguage === "Portuguese") {
-    translatedCourseLanguage = "portugais";
-  }
-
-  if (selectedLanguage === "French") {
-    translatedCourseLanguage = "français";
-  }
-
-}
-    }
 
     enrollmentTitle.textContent =
       t.title.replace("{language}", translatedCourseLanguage);
@@ -386,13 +429,15 @@ if (lessonFrequency) {
   lessonFrequency.options[0].textContent = t.selectFrequency;
   lessonFrequency.options[1].textContent = t.onceWeekly;
   lessonFrequency.options[2].textContent = t.twiceWeekly;
-  lessonFrequency.options[3].textContent = t.threePlusWeekly;
-  lessonFrequency.options[4].textContent = t.notSure;
+  lessonFrequency.options[3].textContent = t.threeWeekly;
+  lessonFrequency.options[4].textContent = t.fourPlusWeekly;
 }
 
 } // closes translateEnrollmentPage()
 
 translateEnrollmentPage();
+console.log("Website language:", localStorage.getItem("language"));
+console.log("Enrollment translations:", enrollmentTranslations[localStorage.getItem("language")]);
 
 // Update enrollment translations when language changes
 const enrollmentLanguageSwitcher = document.getElementById("languageSwitcher");
@@ -401,8 +446,11 @@ if (enrollmentLanguageSwitcher) {
   enrollmentLanguageSwitcher.addEventListener("change", function () {
     localStorage.setItem("language", this.value);
     translateEnrollmentPage();
+ if (typeof updateSulanPricing === "function") {
+      updateSulanPricing();
+    }
+    
   });
-
 }
 // --------------------------------------------------
 // Automatically select language from course page
@@ -479,521 +527,6 @@ if (enrollmentForm) {
     }
 
   });
-
-  // ==================================================
-// FREE TRIAL BOOKING CALENDAR
-// ==================================================
-
-const calendarDays = document.getElementById("calendarDays");
-const calendarMonth = document.getElementById("calendarMonth");
-const previousMonthBtn = document.getElementById("previousMonth");
-const nextMonthBtn = document.getElementById("nextMonth");
-
-const trialTimeSlots = document.getElementById("trialTimeSlots");
-const selectedDateLabel = document.getElementById("selectedDateLabel");
-const studentTimezone = document.getElementById("studentTimezone");
-
-const trialDateInput = document.getElementById("trialDate");
-const trialTimeInput = document.getElementById("trialTime");
-const trialTimezoneInput = document.getElementById("trialTimezone");
-
-const trialSelectionText = document.getElementById("trialSelectionText");
-
-
-// --------------------------------------------------
-// STUDENT TIMEZONE
-// --------------------------------------------------
-
-const detectedTimezone =
-  Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
-
-if (studentTimezone) {
-  studentTimezone.textContent = detectedTimezone;
-}
-
-if (trialTimezoneInput) {
-  trialTimezoneInput.value = detectedTimezone;
-}
-
-
-// --------------------------------------------------
-// CALENDAR STATE
-// --------------------------------------------------
-
-const today = new Date();
-
-today.setHours(0, 0, 0, 0);
-
-let displayedYear = today.getFullYear();
-let displayedMonth = today.getMonth();
-
-let selectedTrialDate = null;
-let selectedTrialTime = null;
-
-
-// --------------------------------------------------
-// TEMPORARY TEST AVAILABILITY
-//
-// This is ONLY for building/testing the interface.
-// We'll replace this with real availability later.
-// --------------------------------------------------
-
-function getTemporaryAvailability(date) {
-
-  const day = date.getDay();
-
-  // Sunday = unavailable
-  if (day === 0) {
-    return [];
-  }
-
-  // Example test slots
-  if (day === 6) {
-    return ["10:00", "12:00", "15:00"];
-  }
-
-  return ["10:00", "13:00", "16:00", "18:00"];
-}
-
-
-// --------------------------------------------------
-// FORMAT MONTH
-// --------------------------------------------------
-
-function formatCalendarMonth(year, month) {
-
-  const date = new Date(year, month, 1);
-
-  return new Intl.DateTimeFormat(
-    localStorage.getItem("language") || "en",
-    {
-      month: "long",
-      year: "numeric"
-    }
-  ).format(date);
-}
-
-
-// --------------------------------------------------
-// FORMAT DATE
-// --------------------------------------------------
-
-function formatSelectedDate(date) {
-
-  return new Intl.DateTimeFormat(
-    localStorage.getItem("language") || "en",
-    {
-      weekday: "long",
-      month: "long",
-      day: "numeric",
-      year: "numeric"
-    }
-  ).format(date);
-}
-
-
-// --------------------------------------------------
-// FORMAT TIME
-// --------------------------------------------------
-
-function formatTrialTime(time) {
-
-  const [hour, minute] = time.split(":");
-
-  const date = new Date();
-
-  date.setHours(
-    Number(hour),
-    Number(minute),
-    0,
-    0
-  );
-
-  return new Intl.DateTimeFormat(
-    localStorage.getItem("language") || "en",
-    {
-      hour: "numeric",
-      minute: "2-digit"
-    }
-  ).format(date);
-}
-
-
-// --------------------------------------------------
-// CREATE CALENDAR
-// --------------------------------------------------
-
-function renderTrialCalendar() {
-
-  if (!calendarDays || !calendarMonth) {
-    return;
-  }
-
-  calendarDays.innerHTML = "";
-
-  calendarMonth.textContent =
-    formatCalendarMonth(displayedYear, displayedMonth);
-
-
-  const firstDay =
-    new Date(displayedYear, displayedMonth, 1);
-
-  const lastDay =
-    new Date(displayedYear, displayedMonth + 1, 0);
-
-  const daysInMonth =
-    lastDay.getDate();
-
-
-  // Convert Sunday-first JS numbering
-  // to Monday-first calendar numbering.
-
-  let startingPosition = firstDay.getDay();
-
-  startingPosition =
-    startingPosition === 0
-      ? 6
-      : startingPosition - 1;
-
-
-  // Empty spaces before day 1
-
-  for (let i = 0; i < startingPosition; i++) {
-
-    const emptyDay =
-      document.createElement("div");
-
-    emptyDay.className =
-      "calendar-day empty";
-
-    calendarDays.appendChild(emptyDay);
-  }
-
-
-  // Actual month days
-
-  for (let dayNumber = 1; dayNumber <= daysInMonth; dayNumber++) {
-
-    const date =
-      new Date(
-        displayedYear,
-        displayedMonth,
-        dayNumber
-      );
-
-    date.setHours(0, 0, 0, 0);
-
-
-    const dayButton =
-      document.createElement("button");
-
-    dayButton.type = "button";
-    dayButton.className = "calendar-day";
-    dayButton.textContent = dayNumber;
-
-
-    const availability =
-      getTemporaryAvailability(date);
-
-
-    // Past date
-
-    if (date < today) {
-
-      dayButton.classList.add("unavailable");
-      dayButton.disabled = true;
-
-    }
-
-    // No availability
-
-    else if (availability.length === 0) {
-
-      dayButton.classList.add("unavailable");
-      dayButton.disabled = true;
-
-    }
-
-    // Available
-
-    else {
-
-      dayButton.classList.add("available");
-
-      dayButton.addEventListener(
-        "click",
-        function () {
-
-          selectTrialDate(date);
-
-        }
-      );
-
-    }
-
-
-    // Keep selected day highlighted
-
-    if (
-      selectedTrialDate &&
-      selectedTrialDate.getFullYear() === date.getFullYear() &&
-      selectedTrialDate.getMonth() === date.getMonth() &&
-      selectedTrialDate.getDate() === date.getDate()
-    ) {
-
-      dayButton.classList.add("selected");
-
-    }
-
-
-    calendarDays.appendChild(dayButton);
-  }
-
-}
-
-
-// --------------------------------------------------
-// SELECT DATE
-// --------------------------------------------------
-
-function selectTrialDate(date) {
-
-  selectedTrialDate =
-    new Date(date);
-
-  selectedTrialTime = null;
-
-
-  if (trialDateInput) {
-
-    const year =
-      selectedTrialDate.getFullYear();
-
-    const month =
-      String(
-        selectedTrialDate.getMonth() + 1
-      ).padStart(2, "0");
-
-    const day =
-      String(
-        selectedTrialDate.getDate()
-      ).padStart(2, "0");
-
-
-    trialDateInput.value =
-      `${year}-${month}-${day}`;
-
-  }
-
-
-  if (trialTimeInput) {
-    trialTimeInput.value = "";
-  }
-
-
-  if (selectedDateLabel) {
-
-    selectedDateLabel.textContent =
-      formatSelectedDate(selectedTrialDate);
-
-  }
-
-
-  if (trialSelectionText) {
-
-    trialSelectionText.textContent =
-      "No time selected";
-
-  }
-
-
-  renderTrialCalendar();
-  renderTrialTimes();
-
-}
-
-
-// --------------------------------------------------
-// RENDER AVAILABLE TIMES
-// --------------------------------------------------
-
-function renderTrialTimes() {
-
-  if (!trialTimeSlots || !selectedTrialDate) {
-    return;
-  }
-
-
-  trialTimeSlots.innerHTML = "";
-
-
-  const availableTimes =
-    getTemporaryAvailability(
-      selectedTrialDate
-    );
-
-
-  availableTimes.forEach(function (time) {
-
-    const timeButton =
-      document.createElement("button");
-
-    timeButton.type = "button";
-
-    timeButton.className =
-      "trial-time-slot";
-
-    timeButton.textContent =
-      formatTrialTime(time);
-
-
-    timeButton.addEventListener(
-      "click",
-      function () {
-
-        selectTrialTime(
-          time,
-          timeButton
-        );
-
-      }
-    );
-
-
-    trialTimeSlots.appendChild(
-      timeButton
-    );
-
-  });
-
-}
-
-
-// --------------------------------------------------
-// SELECT TIME
-// --------------------------------------------------
-
-function selectTrialTime(time, clickedButton) {
-
-  selectedTrialTime = time;
-
-
-  document
-    .querySelectorAll(".trial-time-slot")
-    .forEach(function (button) {
-
-      button.classList.remove("selected");
-
-    });
-
-
-  clickedButton.classList.add("selected");
-
-
-  if (trialTimeInput) {
-    trialTimeInput.value = time;
-  }
-
-
-  if (
-    trialSelectionText &&
-    selectedTrialDate
-  ) {
-
-    trialSelectionText.textContent =
-      `${formatSelectedDate(selectedTrialDate)} · ${formatTrialTime(time)}`;
-
-  }
-
-}
-
-
-// --------------------------------------------------
-// PREVIOUS MONTH
-// --------------------------------------------------
-
-if (previousMonthBtn) {
-
-  previousMonthBtn.addEventListener(
-    "click",
-    function () {
-
-      const previousMonthDate =
-        new Date(
-          displayedYear,
-          displayedMonth - 1,
-          1
-        );
-
-
-      // Don't navigate to months
-      // completely before the current month.
-
-      const currentMonthStart =
-        new Date(
-          today.getFullYear(),
-          today.getMonth(),
-          1
-        );
-
-
-      if (previousMonthDate < currentMonthStart) {
-        return;
-      }
-
-
-      displayedMonth--;
-
-      if (displayedMonth < 0) {
-
-        displayedMonth = 11;
-        displayedYear--;
-
-      }
-
-
-      renderTrialCalendar();
-
-    }
-  );
-
-}
-
-
-// --------------------------------------------------
-// NEXT MONTH
-// --------------------------------------------------
-
-if (nextMonthBtn) {
-
-  nextMonthBtn.addEventListener(
-    "click",
-    function () {
-
-      displayedMonth++;
-
-      if (displayedMonth > 11) {
-
-        displayedMonth = 0;
-        displayedYear++;
-
-      }
-
-
-      renderTrialCalendar();
-
-    }
-  );
-
-}
-
-
-// --------------------------------------------------
-// INITIAL RENDER
-// --------------------------------------------------
-
-renderTrialCalendar();
-
 }
 
 // ==================================================
@@ -1572,3 +1105,128 @@ if (freeTrialYes && freeTrialNo && trialBooking) {
   });
 
 }
+
+// =====================================
+// SULAN PRICING FORM INTEGRATION
+// =====================================
+
+const pricingCountry = document.getElementById("pricingCountry");
+const pricingCurrency = document.getElementById("pricingCurrency");
+const pricePerLessonDisplay = document.getElementById("pricePerLesson");
+const fourWeekPriceDisplay = document.getElementById("fourWeekPrice");
+const pricingStatus = document.getElementById("pricingStatus");
+const exchangeRateDateDisplay = document.getElementById("exchangeRateDate");
+
+const applicationCurrency = document.getElementById("applicationCurrency");
+const applicationPricePerLesson = document.getElementById("applicationPricePerLesson");
+const applicationPackagePrice = document.getElementById("applicationPackagePrice");
+const applicationPricingType = document.getElementById("applicationPricingType");
+const applicationExchangeRateDate = document.getElementById("applicationExchangeRateDate");
+
+
+
+async function updateSulanPricing() {
+  const country = studentCountry?.value;
+  const frequency = lessonFrequency?.value;
+
+  const language = localStorage.getItem("language") || "en";
+  
+
+  const t =
+    enrollmentTranslations[language] ||
+    enrollmentTranslations.en;
+
+    console.log("Pricing language:", language);
+console.log("Pricing translations:", t);
+
+  if (!country) {
+    pricingCountry.textContent = t.selectCountry;
+    pricingCurrency.textContent = "--";
+    pricePerLessonDisplay.textContent = t.requestQuote;
+    fourWeekPriceDisplay.textContent = t.requestQuote;
+    pricingStatus.textContent = t.selectPricingOptions;
+    exchangeRateDateDisplay.textContent = "";
+    return;
+  }
+
+  const currency = getSelectedCurrency(country);
+
+  if (!currency) {
+    pricingCountry.textContent = country;
+    pricingCurrency.textContent = t.requestQuote;
+    pricePerLessonDisplay.textContent = t.requestQuote;
+    fourWeekPriceDisplay.textContent = t.requestQuote;
+    pricingStatus.textContent = t.requestQuote;
+
+    applicationCurrency.value = "";
+    applicationPricePerLesson.value = "";
+    applicationPackagePrice.value = "";
+    applicationPricingType.value = "";
+    applicationExchangeRateDate.value = "";
+    return;
+  }
+
+  pricingCountry.textContent = country;
+  pricingCurrency.textContent = currency;
+  pricingStatus.textContent = t.calculatingPricing;
+
+  try {
+    const rates = await getExchangeRates();
+
+    const price = calculateLessonPrice(country, currency, rates);
+    const packagePrice = calculatePackagePrice(price, frequency);
+
+    pricePerLessonDisplay.textContent =
+      price === null ? t.requestQuote : formatPrice(price, currency);
+
+    fourWeekPriceDisplay.textContent =
+      packagePrice === null ? t.requestQuote : formatPrice(packagePrice, currency);
+
+    const isRegionalPrice =
+      Object.prototype.hasOwnProperty.call(SULAN_PRICING.regionalPrices, country) ||
+      Object.prototype.hasOwnProperty.call(SULAN_PRICING.currencyPrices, currency);
+
+    pricingStatus.textContent =
+      price === null
+        ? t.requestQuote
+        : isRegionalPrice
+          ? t.confirmedRegionalPricing
+          : t.estimatedPricing;
+
+    const rateData = localStorage.getItem("sulan_exchange_rates");
+    const parsedRateData = rateData ? JSON.parse(rateData) : null;
+    const parsedRateDate = parsedRateData?.rateDate || "";
+
+    exchangeRateDateDisplay.textContent =
+      parsedRateDate
+        ? `${t.exchangeRateDate}: ${parsedRateDate}`
+        : "";
+
+    applicationCurrency.value = currency;
+    applicationPricePerLesson.value = price ?? "";
+    applicationPackagePrice.value = packagePrice ?? "";
+    applicationPricingType.value =
+      isRegionalPrice ? "Confirmed regional price" : "Estimated converted price";
+    applicationExchangeRateDate.value = parsedRateDate;
+
+  } catch (error) {
+    console.error("Pricing error:", error);
+
+    pricingStatus.textContent = t.pricingUnavailable;
+
+    applicationCurrency.value = "";
+    applicationPricePerLesson.value = "";
+    applicationPackagePrice.value = "";
+    applicationPricingType.value = "";
+    applicationExchangeRateDate.value = "";
+  }
+}
+
+  // Pricing event listeners
+studentCountry?.addEventListener("change", updateSulanPricing);
+lessonFrequency?.addEventListener("change", updateSulanPricing);
+
+// Initial pricing display
+updateSulanPricing();
+
+

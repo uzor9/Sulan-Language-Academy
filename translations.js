@@ -129,6 +129,14 @@ currentLevel: "What is your current level?",
 selectLevel: "Select your level",
 completeBeginner: "Complete Beginner",
 
+frequencyLabel: "How often would you like to have lessons?",
+selectFrequency: "Select lesson frequency",
+onceWeekly: "Once per week",
+twiceWeekly: "Twice per week",
+threeWeekly: "3 times per week",
+fourPlusWeekly: "4 times per week",
+notSure: "I'm not sure yet",
+
 learningGoal: "What do you want to achieve?",
 learningGoalPlaceholder: "For example: I want to improve my Business English for international job interviews.",
 
@@ -414,6 +422,14 @@ selectLanguage: "Selecciona un idioma",
 currentLevel: "¿Cuál es tu nivel actual?",
 selectLevel: "Selecciona tu nivel",
 completeBeginner: "Principiante absoluto",
+
+frequencyLabel: "¿Con qué frecuencia te gustaría tener clases?",
+selectFrequency: "Selecciona la frecuencia",
+onceWeekly: "Una vez por semana",
+twiceWeekly: "Dos veces por semana",
+threeWeekly: "3 veces por semana",
+fourPlusWeekly: "4 veces por semana",
+notSure: "Aún no estoy seguro/a",
 
 learningGoal: "¿Qué quieres conseguir?",
 learningGoalPlaceholder: "Por ejemplo: Quiero mejorar mi inglés empresarial para entrevistas de trabajo internacionales.",
@@ -702,6 +718,16 @@ currentLevel: "Qual é o seu nível atual?",
 selectLevel: "Selecione seu nível",
 completeBeginner: "Iniciante completo",
 
+
+frequencyLabel: "Com que frequência você gostaria de ter aulas?",
+selectFrequency: "Selecione a frequência",
+onceWeekly: "Uma vez por semana",
+twiceWeekly: "Duas vezes por semana",
+threeWeekly: "3 vezes por semana",
+fourPlusWeekly: "4 vezes por semana",
+notSure: "Ainda não tenho certeza",
+
+
 learningGoal: "O que você quer alcançar?",
 learningGoalPlaceholder: "Por exemplo: Quero melhorar meu inglês para negócios para entrevistas de emprego internacionais.",
 
@@ -986,6 +1012,14 @@ selectLanguage: "请选择一种语言",
 currentLevel: "您目前的语言水平如何？",
 selectLevel: "请选择您的水平",
 completeBeginner: "零基础",
+
+frequencyLabel: "您希望多久上一次课？",
+selectFrequency: "请选择上课频率",
+onceWeekly: "每周一次",
+twiceWeekly: "每周两次",
+threeWeekly: "每周三次",
+fourPlusWeekly: "每周四次",
+notSure: "我还不确定",
 
 learningGoal: "您希望达到什么目标？",
 learningGoalPlaceholder: "例如：我想提高商务英语水平，以便参加国际公司的求职面试。",
@@ -1333,6 +1367,14 @@ reviewSuccessText: "Vos commentaires ont été reçus et seront examinés avant 
   currentLevel: "Quel est votre niveau actuel ?",
   selectLevel: "Sélectionnez votre niveau",
   completeBeginner: "Débutant complet",
+
+  frequencyLabel: "À quelle fréquence souhaitez-vous suivre les cours ?",
+selectFrequency: "Sélectionnez la fréquence",
+onceWeekly: "Une fois par semaine",
+twiceWeekly: "Deux fois par semaine",
+threeWeekly: "3 fois par semaine",
+fourPlusWeekly: "4 fois par semaine",
+notSure: "Je ne suis pas encore sûr(e)",
 
   learningGoal: "Quel est votre objectif ?",
   learningGoalPlaceholder: "Par exemple : Je souhaite améliorer mon anglais professionnel pour des entretiens d’embauche internationaux.",

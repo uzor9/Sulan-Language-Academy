@@ -137,6 +137,13 @@ function changeLanguage(language) {
     }
 
   });
+  if (typeof translateEnrollmentPage === "function") {
+  translateEnrollmentPage();
+}
+
+if (typeof updateSulanPricing === "function") {
+  updateSulanPricing();
+}
 }
 
 
@@ -171,8 +178,8 @@ if (languageBtn && languageDropdown) {
     button.addEventListener("click", function () {
       const lang = this.dataset.lang;
 
-      languageSwitcher.value = lang;
-      changeLanguage(lang);
+     languageSwitcher.value = lang;
+changeLanguage(lang);
 
       languageDropdown.classList.remove("show");
       languageBtn.setAttribute("aria-expanded", "false");

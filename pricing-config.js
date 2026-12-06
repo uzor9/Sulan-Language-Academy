@@ -1,0 +1,46 @@
+
+const SULAN_PRICING = {
+  // Standard international lesson price
+  baseCurrency: "EUR",
+  basePricePerLesson: 12,
+
+  // Exchange-rate settings
+  exchangeRates: {
+    provider: "Frankfurter",
+    baseCurrency: "EUR",
+    cacheDuration: 24 * 60 * 60 * 1000
+  },
+
+  // Country-to-currency mapping
+  currencies: {
+    Nigeria: "NGN",
+    "United States": "USD",
+    "United Kingdom": "GBP",
+    France: "EUR",
+    Germany: "EUR",
+    Switzerland: "CHF",
+    Brazil: "BRL",
+    Portugal: "EUR",
+    Canada: "CAD",
+    Belgium: "EUR",
+    Spain: "EUR",
+    China: "CNY",
+    Mozambique: "MZN"
+  },
+
+  // Manual lesson prices for specific countries
+  regionalPrices: {
+  Nigeria: 10000,
+  Mozambique: 600
+},
+
+  // Manual lesson prices for specific currencies
+  currencyPrices: {},
+
+  // Manual EUR-to-currency exchange rates
+  // Add rates here for currencies Frankfurter does not support
+  manualExchangeRates: {
+    NGN: null,
+    MZN: null
+  }
+};

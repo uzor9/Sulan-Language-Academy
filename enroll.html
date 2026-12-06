@@ -224,18 +224,34 @@
 
         </div>
 
-        <!-- Country / Region -->
+<!-- Country / Region -->
 
 <div class="form-group">
- <label for="studentCountry" id="countryLabel">What country are you currently in?</label>
+  <label for="studentCountry" id="countryLabel">
+    What country are you currently in?
+  </label>
 
-  <input
-    type="text"
+  <select
     id="studentCountry"
     name="studentCountry"
-    placeholder="For example: France, China, Nigeria..."
     required
   >
+    <option value="">Select your country</option>
+    <option value="Nigeria">Nigeria</option>
+    <option value="United States">United States</option>
+    <option value="United Kingdom">United Kingdom</option>
+    <option value="France">France</option>
+    <option value="Germany">Germany</option>
+    <option value="Switzerland">Switzerland</option>
+    <option value="Brazil">Brazil</option>
+    <option value="Portugal">Portugal</option>
+    <option value="Canada">Canada</option>
+    <option value="Belgium">Belgium</option>
+    <option value="Spain">Spain</option>
+    <option value="China">China</option>
+    <option value="Mozambique">Mozambique</option>
+    <option value="Other">Other</option>
+  </select>
 </div>
 
 
@@ -262,16 +278,59 @@
 <!-- Lesson Frequency -->
 
 <div class="form-group">
-  <label for="lessonFrequency" id="frequencyLabel">How often would you like to have lessons?</label>
+  <label for="lessonFrequency" id="frequencyLabel">
+    How many lessons would you like per week?
+  </label>
 
   <select id="lessonFrequency" name="lessonFrequency" required>
     <option value="">Select lesson frequency</option>
-    <option value="Once per week">Once per week</option>
-    <option value="Twice per week">Twice per week</option>
-    <option value="3+ times per week">3+ times per week</option>
-    <option value="Not sure yet">I'm not sure yet</option>
+    <option value="1">1 lesson per week</option>
+    <option value="2">2 lessons per week</option>
+    <option value="3">3 lessons per week</option>
+    <option value="4">4 lessons per week</option>
   </select>
 </div>
+
+<!-- PRICING SUMMARY -->
+
+<!-- PRICING SUMMARY -->
+<div class="form-group pricing-summary">
+  <h3 id="pricingTitle">Your Lesson Pricing</h3>
+
+  <p>
+    <span id="pricingCountryLabel">Country:</span>
+    <strong id="pricingCountry">Select your country</strong>
+  </p>
+
+  <p>
+    <span id="pricingCurrencyLabel">Currency:</span>
+    <strong id="pricingCurrency">--</strong>
+  </p>
+
+  <p>
+    <span id="pricePerLessonLabel">Price per lesson:</span>
+    <strong id="pricePerLesson">Request a quote</strong>
+  </p>
+
+  <p>
+    <span id="fourWeekPackageLabel">Four-week package:</span>
+    <strong id="fourWeekPrice">Request a quote</strong>
+  </p>
+
+  <p id="pricingStatus">
+    Select your country and lesson frequency to view your pricing.
+  </p>
+
+  <small id="exchangeRateDate"></small>
+</div>
+
+<!-- PRICING INFORMATION TO INCLUDE IN APPLICATION -->
+<input type="hidden" id="applicationCurrency" name="applicationCurrency">
+<input type="hidden" id="applicationPricePerLesson" name="applicationPricePerLesson">
+<input type="hidden" id="applicationPackagePrice" name="applicationPackagePrice">
+<input type="hidden" id="applicationPricingType" name="applicationPricingType">
+<input type="hidden" id="applicationExchangeRateDate" name="applicationExchangeRateDate">
+
 
 
 
@@ -531,8 +590,14 @@
   <!-- SCRIPTS -->
 
   <script src="translations.js"></script>
-  <script src="script.js"></script>
-  <script src="enroll.js"></script>
+<script src="script.js"></script>
+
+<!-- Pricing System -->
+<script src="pricing-config.js"></script>
+<script src="pricing.js"></script>
+
+<!-- Enrollment System -->
+<script src="enroll.js"></script>
 
    <!-- Cloudflare Web Analytics -->
     <script
