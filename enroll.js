@@ -28,6 +28,8 @@ const enrollmentTranslations = {
 
   en: {
     title: "You're applying for {language} coaching",
+    enterYourName: "Enter your name",
+emailPlaceholder: "you@example.com",
 
     learningPlaceholder:
       "For example: I want to improve my Business English for international job interviews.",
@@ -79,6 +81,9 @@ confirmedRegionalPricing: "Confirmed regional pricing. Final price confirmed by 
   es: {
     title: "Estás solicitando clases de {language}",
 
+    enterYourName: "Introduce tu nombre",
+emailPlaceholder: "tu@ejemplo.com",
+
     learningPlaceholder:
       "Por ejemplo: Quiero mejorar mi inglés de negocios para entrevistas de trabajo internacionales.",
 
@@ -128,6 +133,9 @@ confirmedRegionalPricing: "Precio regional confirmado por Sulan.",
 
   pt: {
     title: "Você está se inscrevendo para aulas de {language}",
+
+    enterYourName: "Digite seu nome",
+emailPlaceholder: "voce@exemplo.com",
 
     learningPlaceholder:
       "Por exemplo: Quero melhorar meu inglês para entrevistas de emprego internacionais.",
@@ -179,6 +187,9 @@ confirmedRegionalPricing: "Preço regional confirmado pela Sulan.",
   zh: {
     title: "您正在申请{language}语言课程",
 
+    enterYourName: "请输入您的姓名",
+emailPlaceholder: "you@example.com",
+
     learningPlaceholder:
       "例如：我希望提高商务英语水平，以便参加国际工作面试。",
 
@@ -228,6 +239,9 @@ confirmedRegionalPricing: "Sulan 已确认的地区价格。",
 
   fr: {
     title: "Vous vous inscrivez à des cours de {language}",
+
+    enterYourName: "Entrez votre nom",
+emailPlaceholder: "vous@exemple.com",
 
     learningPlaceholder:
       "Par exemple : Je souhaite améliorer mon anglais professionnel pour des entretiens d’embauche internationaux.",
@@ -361,6 +375,18 @@ const translatedCourseLanguage =
     learningGoal.placeholder = t.learningPlaceholder;
   }
 
+  // Translate form placeholders
+
+const placeholders = document.querySelectorAll("[data-i18n-placeholder]");
+
+placeholders.forEach(function(element) {
+  const key = element.getAttribute("data-i18n-placeholder");
+
+  if (t[key]) {
+    element.placeholder = t[key];
+  }
+});
+
 
 // -------------------------
 // Language dropdown
@@ -397,7 +423,7 @@ if (countryLabel) {
 }
 
 if (studentCountry) {
-  studentCountry.placeholder = t.countryPlaceholder;
+  studentCountry.options[0].textContent = t.selectCountry;
 }
 
 
@@ -470,6 +496,13 @@ if (enrollmentForm) {
   enrollmentForm.addEventListener("submit", async function (event) {
 
     event.preventDefault();
+
+        const wantsFreeTrial = document.getElementById("freeTrialYes").checked;
+
+    if (wantsFreeTrial && (!trialDateInput.value || !trialTimeInput.value)) {
+      alert("Please select a date and time for your free trial lesson.");
+      return;
+    }
 
     const submitButton =
       enrollmentForm.querySelector('button[type="submit"]');
@@ -1064,6 +1097,9 @@ function unlockTrialBooking() {
   if (!trialBooking) return;
 
   trialBooking.classList.remove("trial-booking-locked");
+  if (trialTimezoneInput) {
+  trialTimezoneInput.value = detectedTimezone;
+}
 }
 
 function lockTrialBooking() {
@@ -1146,6 +1182,11 @@ console.log("Pricing translations:", t);
     fourWeekPriceDisplay.textContent = t.requestQuote;
     pricingStatus.textContent = t.selectPricingOptions;
     exchangeRateDateDisplay.textContent = "";
+    applicationCurrency.value = "";
+applicationPricePerLesson.value = "";
+applicationPackagePrice.value = "";
+applicationPricingType.value = "";
+applicationExchangeRateDate.value = "";
     return;
   }
 

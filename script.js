@@ -3,9 +3,7 @@
 // Homepage Script
 // =========================
 
-// -------------------------
-// Mobile Navigation
-// -------------------------
+
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
@@ -15,9 +13,7 @@ if (menuBtn && navLinks) {
   });
 }
 
-// -------------------------
-// Animated Counters
-// -------------------------
+
 function animateCounter(id, target, suffix = "") {
   const element = document.getElementById(id);
   if (!element) return;

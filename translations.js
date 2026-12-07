@@ -16,6 +16,20 @@ const translations = {
     navAbout: "About",
     navContact: "Contact",
 
+    availableTimes: "Available Times",
+
+    monday: "Mon",
+tuesday: "Tue",
+wednesday: "Wed",
+thursday: "Thu",
+friday: "Fri",
+saturday: "Sat",
+sunday: "Sun",
+
+selectDateFirst: "Select an available date to see times.",
+yourTrial: "Your trial:",
+noTimeSelected: "No time selected",
+
     // Homepage
     heroTitle: "Learn a Language You Can Actually Use.",
     heroSubtitle: "Personalized online coaching focused on real conversation, confidence, and practical communication.",
@@ -53,6 +67,10 @@ oneOnOneCoachingDescription: "Your full lesson time is focused on you.",
     waitingList: "Join Waiting List",
 
     // Trial section
+    freeTrial: "FREE 30-MINUTE TRIAL",
+bookTrialTitle: "Book Your Free Trial",
+bookTrialDescription: "Select an available date and choose a time that works for you.",
+timesShownIn: "Times shown in your local timezone:",
     trialTitle: "Book a Free 30-Minute Trial Lesson",
     trialDescription: "Experience a real lesson before committing to a course. We'll discuss your goals, assess your current level, and create a personalized learning plan for you.",
     noPayment: "No payment required",
@@ -309,6 +327,20 @@ joinFrenchWaitingList: "Join the Waiting List",
     navAbout: "Acerca de",
     navContact: "Contacto",
 
+    availableTimes: "Horários disponíveis",
+
+    monday: "Lun",
+tuesday: "Mar",
+wednesday: "Mié",
+thursday: "Jue",
+friday: "Vie",
+saturday: "Sáb",
+sunday: "Dom",
+
+selectDateFirst: "Selecciona una fecha disponible para ver los horarios.",
+yourTrial: "Tu clase de prueba:",
+noTimeSelected: "Ningún horario seleccionado",
+
     // Homepage
     heroTitle: "Aprende un idioma que realmente puedas usar.",
 heroSubtitle: "Coaching personalizado en línea centrado en conversaciones reales, confianza y comunicación práctica.",
@@ -348,6 +380,10 @@ oneOnOneCoachingDescription: "Todo el tiempo de la clase está dedicado a ti.",
     waitingList: "Unirse a la Lista de Espera",
 
     // Trial section
+    freeTrial: "PRUEBA GRATUITA DE 30 MINUTOS",
+bookTrialTitle: "Reserva tu clase de prueba gratuita",
+bookTrialDescription: "Selecciona una fecha disponible y elige el horario que mejor te convenga.",
+timesShownIn: "Horarios mostrados en tu zona horaria local:",
     trialTitle: "Reserva una Clase de Prueba Gratuita de 30 Minutos",
     trialDescription: "Experimenta una clase real antes de comprometerte con un curso. Hablaremos sobre tus objetivos, evaluaremos tu nivel actual y crearemos un plan de aprendizaje personalizado para ti.",
     noPayment: "No se requiere pago",
@@ -604,6 +640,20 @@ joinFrenchWaitingList: "Unirme a la lista de espera",
     navAbout: "Sobre",
     navContact: "Contato",
 
+    availableTimes: "Horários disponíveis",
+
+    monday: "Seg",
+tuesday: "Ter",
+wednesday: "Qua",
+thursday: "Qui",
+friday: "Sex",
+saturday: "Sáb",
+sunday: "Dom",
+
+selectDateFirst: "Selecione uma data disponível para ver os horários.",
+yourTrial: "Sua aula experimental:",
+noTimeSelected: "Nenhum horário selecionado",
+
     // Homepage
     heroTitle: "Aprenda um idioma que você realmente possa usar.",
 heroSubtitle: "Coaching online personalizado focado em conversas reais, confiança e comunicação prática.",
@@ -642,6 +692,10 @@ oneOnOneCoachingDescription: "Todo o tempo da aula é dedicado a você.",
     waitingList: "Entrar na Lista de Espera",
 
     // Trial section
+    freeTrial: "AULA EXPERIMENTAL GRATUITA DE 30 MINUTOS",
+bookTrialTitle: "Agende sua aula experimental gratuita",
+bookTrialDescription: "Selecione uma data disponível e escolha o horário que for melhor para você.",
+timesShownIn: "Horários exibidos no seu fuso horário local:",
     trialTitle: "Agende uma Aula Experimental Gratuita de 30 Minutos",
     trialDescription: "Experimente uma aula real antes de se comprometer com um curso. Vamos conversar sobre seus objetivos, avaliar seu nível atual e criar um plano de aprendizagem personalizado para você.",
     noPayment: "Nenhum pagamento necessário",
@@ -899,6 +953,20 @@ joinFrenchWaitingList: "Entrar na lista de espera",
     navAbout: "关于我们",
     navContact: "联系我们",
 
+    availableTimes: "可选时间",
+
+    monday: "周一",
+tuesday: "周二",
+wednesday: "周三",
+thursday: "周四",
+friday: "周五",
+saturday: "周六",
+sunday: "周日",
+
+selectDateFirst: "请选择一个可用日期以查看时间。",
+yourTrial: "您的试听课：",
+noTimeSelected: "尚未选择时间",
+
     // Homepage
    heroTitle: "学习一门真正能用的语言。",
 heroSubtitle: "个性化在线语言辅导，专注于真实对话、自信表达和实用沟通。",
@@ -937,6 +1005,10 @@ oneOnOneCoachingDescription: "整节课的时间都专注于你的学习。",
     waitingList: "加入候补名单",
 
     // Trial section
+    freeTrial: "30分钟免费试听课",
+bookTrialTitle: "预约免费试听课",
+bookTrialDescription: "选择一个可用日期，并挑选适合您的时间。",
+timesShownIn: "时间显示为您当地的时区：",
     trialTitle: "预约30分钟免费试听课",
     trialDescription: "在报名课程之前体验真实的课堂。我们会了解你的目标、评估你的当前水平，并为你制定个性化的学习计划。",
     noPayment: "无需付款",
@@ -1193,6 +1265,20 @@ fr: {
   navAbout: "À propos",
   navContact: "Contact",
 
+  availableTimes: "Horaires disponibles",
+
+  monday: "Lun",
+tuesday: "Mar",
+wednesday: "Mer",
+thursday: "Jeu",
+friday: "Ven",
+saturday: "Sam",
+sunday: "Dim",
+
+selectDateFirst: "Sélectionnez une date disponible pour voir les horaires.",
+yourTrial: "Votre cours d'essai :",
+noTimeSelected: "Aucun horaire sélectionné",
+
   // Homepage
   heroTitle: "Apprenez une langue que vous pouvez vraiment utiliser.",
 heroSubtitle: "Un coaching personnalisé en ligne axé sur de vraies conversations, la confiance et la communication pratique.",
@@ -1231,6 +1317,10 @@ oneOnOneCoachingDescription: "Toute la durée du cours est consacrée à vous.",
   waitingList: "Rejoindre la liste d’attente",
 
   // Trial
+  freeTrial: "ESSAI GRATUIT DE 30 MINUTES",
+bookTrialTitle: "Réservez votre cours d'essai gratuit",
+bookTrialDescription: "Sélectionnez une date disponible et choisissez l'heure qui vous convient.",
+timesShownIn: "Horaires affichés dans votre fuseau horaire local :",
   trialTitle: "Réservez une séance d’essai gratuite de 30 minutes",
   trialDescription: "Découvrez une véritable séance avant de vous engager. Nous discuterons de vos objectifs, évaluerons votre niveau actuel et créerons un plan d’apprentissage personnalisé.",
   noPayment: "Aucun paiement requis",
