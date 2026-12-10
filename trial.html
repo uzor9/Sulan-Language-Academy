@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Free Trial - Sulan Language Academy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="enroll-page">
+
+<nav>
+  <a href="index.html" class="logo">SULAN LANGUAGE ACADEMY</a>
+  <button id="menuBtn" class="menu-button">☰</button>
+
+  <ul id="navLinks">
+    <li><a id="navHome" data-i18n="navHome" href="index.html">Home</a></li>
+    <li><a id="navCourses" data-i18n="navCourses" href="courses.html">Courses</a></li>
+    <li><a id="navAbout" data-i18n="navAbout" href="about.html">About</a></li>
+    <li><a id="navContact" data-i18n="navContact" href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="language-menu">
+    <button id="languageBtn" class="language-button" type="button" aria-label="Choose language" aria-expanded="false">🌐</button>
+
+    <div id="languageDropdown" class="language-dropdown">
+      <button type="button" data-lang="en">English</button>
+      <button type="button" data-lang="es">Español</button>
+      <button type="button" data-lang="pt">Português</button>
+      <button type="button" data-lang="fr">Français</button>
+      <button type="button" data-lang="zh">中文</button>
+    </div>
+  </div>
+
+  <select id="languageSwitcher" hidden>
+    <option value="en">English</option>
+    <option value="es">Español</option>
+    <option value="pt">Português</option>
+    <option value="fr">Français</option>
+    <option value="zh">中文</option>
+  </select>
+
+  <button id="darkModeBtn" class="dark-mode-button">🌙</button>
+</nav>
+
+<main class="enroll-container">
+
+  <section class="enroll-header">
+    <p class="eyebrow" data-i18n="startYourJourney">START YOUR JOURNEY</p>
+    <h1 data-i18n="bookTrialTitle">Book Your Free Trial</h1>
+    <p data-i18n="bookTrialIntro">Experience a real lesson before committing to a course.</p>
+  </section>
+
+  <section class="enroll-card">
+
+    <form id="trialForm" action="https://formspree.io/f/xgawpkpn" method="POST">
+
+      <div class="form-group">
+        <label for="studentName" data-i18n="yourName">Your Name</label>
+        <input type="text" id="studentName" name="studentName"
+          placeholder="Enter your name"
+          data-i18n-placeholder="enterYourName" required>
+      </div>
+
+      <div class="form-group">
+        <label for="studentEmail" data-i18n="emailAddress">Email Address</label>
+        <input type="email" id="studentEmail" name="studentEmail"
+          placeholder="you@example.com"
+          data-i18n-placeholder="emailPlaceholder" required>
+      </div>
+
+      <div class="form-group">
+        <label for="studentCountry" data-i18n="countryQuestion">What country are you currently in?</label>
+        <select id="studentCountry" name="studentCountry" required>
+          <option value="" data-i18n="selectCountry">Select your country</option>
+          <option value="Nigeria" data-i18n="countryNigeria">Nigeria</option>
+          <option value="United States" data-i18n="countryUSA">United States</option>
+          <option value="United Kingdom" data-i18n="countryUK">United Kingdom</option>
+          <option value="France" data-i18n="countryFrance">France</option>
+          <option value="Germany" data-i18n="countryGermany">Germany</option>
+          <option value="Switzerland" data-i18n="countrySwitzerland">Switzerland</option>
+          <option value="Brazil" data-i18n="countryBrazil">Brazil</option>
+          <option value="Portugal" data-i18n="countryPortugal">Portugal</option>
+          <option value="Canada" data-i18n="countryCanada">Canada</option>
+          <option value="Belgium" data-i18n="countryBelgium">Belgium</option>
+          <option value="Spain" data-i18n="countrySpain">Spain</option>
+          <option value="China" data-i18n="countryChina">China</option>
+          <option value="Mozambique" data-i18n="countryMozambique">Mozambique</option>
+          <option value="Other" data-i18n="countryOther">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="languageChoice" data-i18n="languageToLearn">What language do you want to learn?</label>
+        <select id="languageChoice" name="languageChoice" required>
+          <option value="" data-i18n="selectLanguage">Select a language</option>
+          <option value="English" data-i18n="englishLanguage">English</option>
+          <option value="Spanish" data-i18n="spanishLanguage">Spanish</option>
+          <option value="Portuguese" data-i18n="portugueseLanguage">Portuguese</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="currentLevel" data-i18n="currentLevel">What is your current level?</label>
+        <select id="currentLevel" name="currentLevel" required>
+          <option value="" data-i18n="selectLevel">Select your level</option>
+          <option value="Complete Beginner" data-i18n="completeBeginner">Complete Beginner</option>
+          <option value="Beginner" data-i18n="beginnerLevel">Beginner (A1–A2)</option>
+          <option value="Intermediate" data-i18n="intermediateLevel">Intermediate (B1–B2)</option>
+          <option value="Advanced" data-i18n="advancedLevel">Advanced (C1–C2)</option>
+        </select>
+      </div>
+
+      <div class="trial-booking" id="trialBooking">
+
+        <div class="trial-booking-header">
+          <p class="eyebrow" data-i18n="freeTrial">FREE 30-MINUTE TRIAL</p>
+          <h2 data-i18n="chooseDateTitle">Choose Your Preferred Date</h2>
+          <p data-i18n="chooseDateDescription">Select an available date and choose a time that works for you.</p>
+
+          <p class="timezone-note">
+            🌍 <span data-i18n="timesShownIn">Times shown in your local timezone:</span>
+            <strong id="studentTimezone"></strong>
+          </p>
+        </div>
+
+        <div class="trial-calendar">
+
+          <div class="calendar-header">
+            <button type="button" id="previousMonth" class="calendar-arrow" aria-label="Previous month">‹</button>
+            <h3 id="calendarMonth"></h3>
+            <button type="button" id="nextMonth" class="calendar-arrow" aria-label="Next month">›</button>
+          </div>
+
+          <div class="calendar-weekdays">
+            <span data-i18n="monday">Mon</span>
+            <span data-i18n="tuesday">Tue</span>
+            <span data-i18n="wednesday">Wed</span>
+            <span data-i18n="thursday">Thu</span>
+            <span data-i18n="friday">Fri</span>
+            <span data-i18n="saturday">Sat</span>
+            <span data-i18n="sunday">Sun</span>
+          </div>
+
+          <div class="calendar-days" id="calendarDays"></div>
+        </div>
+
+        <div class="trial-times-section" id="trialTimesSection">
+          <h3 data-i18n="availableTimes">Available Times</h3>
+          <p id="selectedDateLabel" class="selected-date-label" data-i18n="selectDateFirst">
+            Select an available date to see times.
+          </p>
+          <div class="trial-time-slots" id="trialTimeSlots"></div>
+        </div>
+
+        <div class="trial-selection" id="trialSelection">
+          <span data-i18n="yourTrial">Your trial:</span>
+          <strong id="trialSelectionText" data-i18n="noTimeSelected">No time selected</strong>
+        </div>
+
+        <input type="hidden" id="trialDate" name="trialDate">
+        <input type="hidden" id="trialTime" name="trialTime">
+        <input type="hidden" id="trialTimezone" name="trialTimezone">
+
+      </div>
+
+      <button type="submit" class="signup-button enrollment-submit" data-i18n="bookMyFreeTrial">
+        Book My Free Trial
+      </button>
+
+    </form>
+
+    <div id="trialSuccess" class="enrollment-success">
+      <div class="success-icon">✓</div>
+
+      <h2 data-i18n="trialBookingReceived">Trial Booking Received!</h2>
+
+      <p data-i18n="trialBookingThanks">
+        Thank you for booking a free trial with Sulan Language Academy.
+        We'll review your booking and get back to you soon.
+      </p>
+
+      <a href="index.html" class="view-courses-button" data-i18n="backToHome">
+        Back to Home
+      </a>
+    </div>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-content">
+
+    <div class="footer-brand">
+      <h3>SULAN LANGUAGE ACADEMY</h3>
+      <p data-i18n="footerDescription">
+        Helping students become fluent and confident in English, Spanish, Portuguese, and French.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="courses.html" data-i18n="navCourses">Courses</a>
+      <a href="about.html" data-i18n="navAbout">About</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+    </div>
+
+    <div class="footer-contact">
+      <p><strong data-i18n="email">Email:</strong> uzornndy@gmail.com</p>
+      <p><strong>WhatsApp:</strong> +234 813 991 4417</p>
+      <p><strong>WeChat:</strong> <span data-i18n="wechatAvailability">Available for Chinese students</span></p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p data-i18n="copyright">© 2026 Sulan Language Academy. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+<script src="trial.js"></script>
+
+</body>
+</html>

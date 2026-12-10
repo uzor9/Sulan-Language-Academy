@@ -5,7 +5,13 @@
 
 async function getExchangeRates() {
   const cacheKey = "sulan_exchange_rates";
-  const cached = localStorage.getItem(cacheKey);
+  let cached = null;
+
+try {
+  cached = localStorage.getItem(cacheKey);
+} catch (error) {
+  console.warn("Unable to access exchange-rate cache:", error);
+}
 
   // Prepare manually maintained exchange rates
   const manualRates = Object.fromEntries(
@@ -55,6 +61,7 @@ async function getExchangeRates() {
   };
 
   // Cache the rates for 24 hours
+  try {
   localStorage.setItem(
     cacheKey,
     JSON.stringify({
@@ -63,6 +70,9 @@ async function getExchangeRates() {
       rateDate: data.date
     })
   );
+} catch (error) {
+  console.warn("Unable to save exchange-rate cache:", error);
+}
 
   return rates;
 }

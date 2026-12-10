@@ -2450,6 +2450,13 @@ body.dark-mode .about-cta {
 
 /* STAR RATING */
 
+.star-rating-field {
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
 .star-rating {
   display: flex;
   flex-direction: row-reverse;
@@ -2769,4 +2776,21 @@ body.dark-mode .trial-choice-option:hover {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+/* Course card button layout */
+.course-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-top: auto;
+}
+
+.course-buttons .signup-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
 }

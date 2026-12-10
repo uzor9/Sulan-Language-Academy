@@ -29,6 +29,10 @@ sunday: "Sun",
 selectDateFirst: "Select an available date to see times.",
 yourTrial: "Your trial:",
 noTimeSelected: "No time selected",
+trialSelectDateTimeError: "Please select a date and time for your free trial.",
+trialSubmitting: "Submitting...",
+trialBookButton: "Book My Free Trial",
+trialSubmissionError: "Something went wrong. Please try again.",
 
     // Homepage
     heroTitle: "Learn a Language You Can Actually Use.",
@@ -126,6 +130,7 @@ sendMessage: "Send Message",
 
 yourName: "Your Name",
 yourEmail: "Your Email",
+yourMessage: "Your Message",
 learningMessage: "Tell me what you'd like to learn...",
 
 startYourJourney: "START YOUR JOURNEY",
@@ -312,6 +317,46 @@ launchLabel: "Estimated Launch:",
 comingSoon: "Coming soon",
 
 joinFrenchWaitingList: "Join the Waiting List",
+
+// Trial Booking Page
+bookTrialIntro: "Experience a real lesson before committing to a course.",
+
+countryQuestion: "What country are you currently in?",
+selectCountry: "Select your country",
+
+countryNigeria: "Nigeria",
+countryUSA: "United States",
+countryUK: "United Kingdom",
+countryFrance: "France",
+countryGermany: "Germany",
+countrySwitzerland: "Switzerland",
+countryBrazil: "Brazil",
+countryPortugal: "Portugal",
+countryCanada: "Canada",
+countryBelgium: "Belgium",
+countrySpain: "Spain",
+countryChina: "China",
+countryMozambique: "Mozambique",
+countryOther: "Other",
+
+englishLanguage: "English",
+spanishLanguage: "Spanish",
+portugueseLanguage: "Portuguese",
+
+beginnerLevel: "Beginner (A1–A2)",
+intermediateLevel: "Intermediate (B1–B2)",
+advancedLevel: "Advanced (C1–C2)",
+
+chooseDateTitle: "Choose Your Preferred Date",
+chooseDateDescription: "Select an available date and choose a time that works for you.",
+
+bookMyFreeTrial: "Book My Free Trial",
+
+trialBookingReceived: "Trial Booking Received!",
+trialBookingThanks: "Thank you for booking a free trial with Sulan Language Academy. We'll review your booking and get back to you soon.",
+
+footerDescription: "Helping students become fluent and confident in English, Spanish, Portuguese, and French.",
+copyright: "© 2026 Sulan Language Academy. All rights reserved.",
 },
 
 
@@ -340,6 +385,10 @@ sunday: "Dom",
 selectDateFirst: "Selecciona una fecha disponible para ver los horarios.",
 yourTrial: "Tu clase de prueba:",
 noTimeSelected: "Ningún horario seleccionado",
+trialSelectDateTimeError: "Por favor, selecciona una fecha y hora para tu clase de prueba gratuita.",
+trialSubmitting: "Enviando...",
+trialBookButton: "Reservar mi clase de prueba gratuita",
+trialSubmissionError: "Algo salió mal. Por favor, inténtalo de nuevo.",
 
     // Homepage
     heroTitle: "Aprende un idioma que realmente puedas usar.",
@@ -438,6 +487,7 @@ sendMessage: "Enviar mensaje",
 
 yourName: "Tu nombre",
 yourEmail: "Tu correo electrónico",
+yourMessage: "Tu mensaje",
 learningMessage: "Cuéntame qué te gustaría aprender...",
 
 startYourJourney: "COMIENZA TU VIAJE",
@@ -625,6 +675,46 @@ launchLabel: "Lanzamiento estimado:",
 comingSoon: "Próximamente",
 
 joinFrenchWaitingList: "Unirme a la lista de espera",
+
+// Trial Booking Page
+bookTrialIntro: "Experimenta una clase real antes de comprometerte con un curso.",
+
+countryQuestion: "¿En qué país te encuentras actualmente?",
+selectCountry: "Selecciona tu país",
+
+countryNigeria: "Nigeria",
+countryUSA: "Estados Unidos",
+countryUK: "Reino Unido",
+countryFrance: "Francia",
+countryGermany: "Alemania",
+countrySwitzerland: "Suiza",
+countryBrazil: "Brasil",
+countryPortugal: "Portugal",
+countryCanada: "Canadá",
+countryBelgium: "Bélgica",
+countrySpain: "España",
+countryChina: "China",
+countryMozambique: "Mozambique",
+countryOther: "Otro",
+
+englishLanguage: "Inglés",
+spanishLanguage: "Español",
+portugueseLanguage: "Portugués",
+
+beginnerLevel: "Principiante (A1–A2)",
+intermediateLevel: "Intermedio (B1–B2)",
+advancedLevel: "Avanzado (C1–C2)",
+
+chooseDateTitle: "Elige tu fecha preferida",
+chooseDateDescription: "Selecciona una fecha disponible y elige el horario que mejor te convenga.",
+
+bookMyFreeTrial: "Reservar mi clase de prueba gratuita",
+
+trialBookingReceived: "¡Reserva de clase de prueba recibida!",
+trialBookingThanks: "Gracias por reservar una clase de prueba gratuita con Sulan Language Academy. Revisaremos tu reserva y nos pondremos en contacto contigo pronto.",
+
+footerDescription: "Ayudamos a los estudiantes a desarrollar fluidez y confianza en inglés, español, portugués y francés.",
+copyright: "© 2026 Sulan Language Academy. Todos los derechos reservados.",
 },
 
 
@@ -653,6 +743,10 @@ sunday: "Dom",
 selectDateFirst: "Selecione uma data disponível para ver os horários.",
 yourTrial: "Sua aula experimental:",
 noTimeSelected: "Nenhum horário selecionado",
+trialSelectDateTimeError: "Por favor, selecione uma data e um horário para sua aula experimental gratuita.",
+trialSubmitting: "Enviando...",
+trialBookButton: "Agendar minha aula experimental gratuita",
+trialSubmissionError: "Algo deu errado. Por favor, tente novamente.",
 
     // Homepage
     heroTitle: "Aprenda um idioma que você realmente possa usar.",
@@ -751,6 +845,7 @@ sendMessage: "Enviar mensagem",
 
 yourName: "Seu nome",
 yourEmail: "Seu e-mail",
+yourMessage: "Sua mensagem",
 learningMessage: "Conte-me o que você gostaria de aprender...",
 
 startYourJourney: "COMECE SUA JORNADA",
@@ -938,6 +1033,46 @@ launchLabel: "Lançamento previsto:",
 comingSoon: "Em breve",
 
 joinFrenchWaitingList: "Entrar na lista de espera",
+
+// Trial Booking Page
+bookTrialIntro: "Experimente uma aula real antes de se comprometer com um curso.",
+
+countryQuestion: "Em que país você está atualmente?",
+selectCountry: "Selecione seu país",
+
+countryNigeria: "Nigéria",
+countryUSA: "Estados Unidos",
+countryUK: "Reino Unido",
+countryFrance: "França",
+countryGermany: "Alemanha",
+countrySwitzerland: "Suíça",
+countryBrazil: "Brasil",
+countryPortugal: "Portugal",
+countryCanada: "Canadá",
+countryBelgium: "Bélgica",
+countrySpain: "Espanha",
+countryChina: "China",
+countryMozambique: "Moçambique",
+countryOther: "Outro",
+
+englishLanguage: "Inglês",
+spanishLanguage: "Espanhol",
+portugueseLanguage: "Português",
+
+beginnerLevel: "Iniciante (A1–A2)",
+intermediateLevel: "Intermediário (B1–B2)",
+advancedLevel: "Avançado (C1–C2)",
+
+chooseDateTitle: "Escolha sua data preferida",
+chooseDateDescription: "Selecione uma data disponível e escolha o horário que for melhor para você.",
+
+bookMyFreeTrial: "Agendar minha aula experimental gratuita",
+
+trialBookingReceived: "Agendamento da aula experimental recebido!",
+trialBookingThanks: "Obrigado por agendar uma aula experimental gratuita com a Sulan Language Academy. Vamos analisar seu agendamento e entraremos em contato em breve.",
+
+footerDescription: "Ajudamos alunos a desenvolver fluência e confiança em inglês, espanhol, português e francês.",
+copyright: "© 2026 Sulan Language Academy. Todos os direitos reservados.",
 },
 
 
@@ -966,6 +1101,10 @@ sunday: "周日",
 selectDateFirst: "请选择一个可用日期以查看时间。",
 yourTrial: "您的试听课：",
 noTimeSelected: "尚未选择时间",
+trialSelectDateTimeError: "请选择免费试听课的日期和时间。",
+trialSubmitting: "正在提交...",
+trialBookButton: "预约我的免费试听课",
+trialSubmissionError: "出现了一些问题，请重试。",
 
     // Homepage
    heroTitle: "学习一门真正能用的语言。",
@@ -1064,6 +1203,8 @@ sendMessage: "发送消息",
 
 yourName: "您的姓名",
 yourEmail: "您的邮箱",
+yourMessage: "您的留言",
+
 learningMessage: "告诉我您想学习什么...",
 
 startYourJourney: "开始您的语言学习之旅",
@@ -1251,6 +1392,46 @@ launchLabel: "预计推出：",
 comingSoon: "即将推出",
 
 joinFrenchWaitingList: "加入等候名单",
+
+// Trial Booking Page
+bookTrialIntro: "在报名课程之前，先体验一次真实的课程。",
+
+countryQuestion: "您目前居住在哪个国家？",
+selectCountry: "请选择您的国家",
+
+countryNigeria: "尼日利亚",
+countryUSA: "美国",
+countryUK: "英国",
+countryFrance: "法国",
+countryGermany: "德国",
+countrySwitzerland: "瑞士",
+countryBrazil: "巴西",
+countryPortugal: "葡萄牙",
+countryCanada: "加拿大",
+countryBelgium: "比利时",
+countrySpain: "西班牙",
+countryChina: "中国",
+countryMozambique: "莫桑比克",
+countryOther: "其他",
+
+englishLanguage: "英语",
+spanishLanguage: "西班牙语",
+portugueseLanguage: "葡萄牙语",
+
+beginnerLevel: "初学者 (A1–A2)",
+intermediateLevel: "中级 (B1–B2)",
+advancedLevel: "高级 (C1–C2)",
+
+chooseDateTitle: "选择您希望的日期",
+chooseDateDescription: "选择一个可预约的日期和适合您的时间。",
+
+bookMyFreeTrial: "预约免费试听课",
+
+trialBookingReceived: "试听课预约已收到！",
+trialBookingThanks: "感谢您预约 Sulan Language Academy 的免费试听课。我们会审核您的预约并尽快与您联系。",
+
+footerDescription: "帮助学生自信流利地使用英语、西班牙语、葡萄牙语和法语。",
+copyright: "© 2026 Sulan Language Academy。保留所有权利。",
 },
 
 // =========================
@@ -1278,6 +1459,10 @@ sunday: "Dim",
 selectDateFirst: "Sélectionnez une date disponible pour voir les horaires.",
 yourTrial: "Votre cours d'essai :",
 noTimeSelected: "Aucun horaire sélectionné",
+trialSelectDateTimeError: "Veuillez sélectionner une date et une heure pour votre cours d'essai gratuit.",
+trialSubmitting: "Envoi en cours...",
+trialBookButton: "Réserver mon cours d'essai gratuit",
+trialSubmissionError: "Une erreur s'est produite. Veuillez réessayer.",
 
   // Homepage
   heroTitle: "Apprenez une langue que vous pouvez vraiment utiliser.",
@@ -1437,6 +1622,7 @@ reviewSuccessText: "Vos commentaires ont été reçus et seront examinés avant 
 
   yourName: "Votre nom",
   yourEmail: "Votre adresse e-mail",
+  yourMessage: "Votre message",
   learningMessage: "Dites-moi ce que vous aimeriez apprendre...",
 
   startYourJourney: "COMMENCEZ VOTRE PARCOURS",
@@ -1564,6 +1750,44 @@ launchLabel: "Lancement prévu :",
 comingSoon: "Bientôt disponible",
 
 joinFrenchWaitingList: "Rejoindre la liste d'attente",
-}
+// Trial Booking Page
+bookTrialIntro: "Découvrez un véritable cours avant de vous engager dans une formation.",
 
+countryQuestion: "Dans quel pays vous trouvez-vous actuellement ?",
+selectCountry: "Sélectionnez votre pays",
+
+countryNigeria: "Nigeria",
+countryUSA: "États-Unis",
+countryUK: "Royaume-Uni",
+countryFrance: "France",
+countryGermany: "Allemagne",
+countrySwitzerland: "Suisse",
+countryBrazil: "Brésil",
+countryPortugal: "Portugal",
+countryCanada: "Canada",
+countryBelgium: "Belgique",
+countrySpain: "Espagne",
+countryChina: "Chine",
+countryMozambique: "Mozambique",
+countryOther: "Autre",
+
+englishLanguage: "Anglais",
+spanishLanguage: "Espagnol",
+portugueseLanguage: "Portugais",
+
+beginnerLevel: "Débutant (A1–A2)",
+intermediateLevel: "Intermédiaire (B1–B2)",
+advancedLevel: "Avancé (C1–C2)",
+
+chooseDateTitle: "Choisissez la date qui vous convient",
+chooseDateDescription: "Sélectionnez une date disponible et choisissez l'heure qui vous convient.",
+
+bookMyFreeTrial: "Réserver mon cours d'essai gratuit",
+
+trialBookingReceived: "Réservation du cours d'essai reçue !",
+trialBookingThanks: "Merci d'avoir réservé un cours d'essai gratuit avec Sulan Language Academy. Nous examinerons votre réservation et vous contacterons bientôt.",
+
+footerDescription: "Nous aidons les étudiants à développer leur aisance et leur confiance en anglais, espagnol, portugais et français.",
+copyright: "© 2026 Sulan Language Academy. Tous droits réservés.",
+}
 };
