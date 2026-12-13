@@ -5,8 +5,6 @@ const trialLanguage = document.getElementById("languageChoice");
 const params = new URLSearchParams(window.location.search);
 const selectedLanguage = params.get("language");
 
-const languageSwitcher = document.getElementById("languageSwitcher");
-
 const dateLocales = {
   en: "en-US",
   es: "es-ES",
