@@ -477,8 +477,12 @@ if (enrollmentLanguageSwitcher) {
     translateEnrollmentPage();
  if (typeof updateSulanPricing === "function") {
       updateSulanPricing();
-    }
-    
+ }
+
+      if (reviewSection && !reviewSection.hidden) {
+  populateEnrollmentReview();
+}
+   
   });
 }
 // --------------------------------------------------
@@ -493,6 +497,137 @@ if (selectedLanguage && languageChoice) {
     languageChoice.value = normalizedLang;
 }
 
+
+// =====================================
+// ENROLLMENT REVIEW / CHECKOUT
+// =====================================
+
+const reviewButton = document.getElementById("reviewEnrollmentBtn");
+const editButton = document.getElementById("editEnrollmentBtn");
+const reviewSection = document.getElementById("enrollmentReview");
+
+if (reviewButton && editButton && reviewSection) {
+
+  function populateEnrollmentReview() {
+     const currentLanguage = localStorage.getItem("language") || "en";
+
+const t =
+  enrollmentTranslations[currentLanguage] ||
+  enrollmentTranslations.en;
+
+  // Populate personal information
+    document.getElementById("reviewName").textContent =
+      document.getElementById("studentName").value;
+
+    document.getElementById("reviewEmail").textContent =
+      document.getElementById("studentEmail").value;
+
+    document.getElementById("reviewCountry").textContent =
+      studentCountry.value;
+
+    // Populate learning preferences
+    const reviewLanguageNames = {
+  English: t.english,
+  Spanish: t.spanish,
+  Portuguese: t.portuguese,
+  French: t.french
+};
+
+document.getElementById("reviewLanguage").textContent =
+  reviewLanguageNames[languageChoice.value] || languageChoice.value;
+
+    const reviewLevelNames = {
+  "Complete Beginner": t.completeBeginner,
+  "Beginner (A1–A2)": t.beginner,
+  "Intermediate (B1–B2)": t.intermediate,
+  "Advanced (C1–C2)": t.advanced
+};
+
+document.getElementById("reviewLevel").textContent =
+  reviewLevelNames[currentLevel.value] || currentLevel.value;
+
+    const reviewCoachingNames = {
+  "General Language Coaching": t.generalCoaching,
+  "Business & Professional Coaching": t.businessCoaching,
+  "Personalized Coaching": t.personalizedCoaching
+};
+
+document.getElementById("reviewCoaching").textContent =
+  reviewCoachingNames[coachingType.value] || coachingType.value;
+    const frequencyNames = {
+  "1": t.onceWeekly,
+  "2": t.twiceWeekly,
+  "3": t.threeWeekly,
+  "4": t.fourPlusWeekly
+};
+
+document.getElementById("reviewFrequency").textContent =
+  frequencyNames[lessonFrequency.value] || t.notSure;
+
+    document.getElementById("reviewGoal").textContent =
+      learningGoal.value;
+
+    // Populate pricing information
+    document.getElementById("reviewCurrency").textContent =
+      applicationCurrency.value || "To be confirmed";
+
+    document.getElementById("reviewLessonPrice").textContent =
+      pricePerLessonDisplay.textContent;
+
+    document.getElementById("reviewPackagePrice").textContent =
+      fourWeekPriceDisplay.textContent;
+
+    const pricingTypeText =
+  applicationPricingType.value === "Confirmed regional price"
+    ? t.confirmedRegionalPricing
+    : applicationPricingType.value === "Estimated converted price"
+      ? t.estimatedPricing
+      : t.requestQuote;
+
+document.getElementById("reviewPricingType").textContent =
+  pricingTypeText;
+}
+  reviewButton.addEventListener("click", function () {
+   
+
+    // Validate all enrollment fields before showing the review
+    if (!enrollmentForm.reportValidity()) {
+      return;
+    }
+
+    populateEnrollmentReview();
+
+    // Hide the form and display the review
+    basicInformationFields.hidden = true;
+    fullEnrollmentFields.hidden = true;
+    reviewButton.hidden = true;
+    reviewSection.hidden = false;
+
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+
+  });
+
+  // Allow students to return and edit their answers
+  editButton.addEventListener("click", function () {
+
+    reviewSection.hidden = true;
+
+    basicInformationFields.hidden = false;
+    fullEnrollmentFields.hidden = false;
+
+    reviewButton.hidden = false;
+
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+
+  });
+
+}
 
 // --------------------------------------------------
 // Submit application to Formspree
@@ -591,6 +726,7 @@ async function updateSulanPricing() {
   const t =
     enrollmentTranslations[language] ||
     enrollmentTranslations.en;
+    
 
   if (!country) {
     pricingCountry.textContent = t.selectCountry;

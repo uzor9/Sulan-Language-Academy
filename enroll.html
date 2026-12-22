@@ -355,15 +355,79 @@
         </div>
 </div>
 
-        <!-- SUBMIT -->
+        <!-- REVIEW APPLICATION BUTTON -->
+<button
+  type="button"
+  id="reviewEnrollmentBtn"
+  class="signup-button enrollment-submit"
+  data-i18n="reviewApplication"
+>
+  Review My Application →
+</button>
 
-        <button
-          type="submit"
-          class="signup-button enrollment-submit"
-          data-i18n="submitApplication"
-        >
-          Submit Application
-        </button>
+<!-- REVIEW / CHECKOUT SECTION -->
+<div id="enrollmentReview" hidden>
+
+  <h2 data-i18n="reviewTitle">
+  Review Your Enrollment
+</h2>
+  <p data-i18n="reviewSubtitle">
+  Please check your selections and pricing before submitting.
+</p>
+
+  <div class="review-section">
+    <h3 data-i18n="reviewPersonalInfo">
+  Personal Information
+</h3>
+    <p><span data-i18n="reviewName">Name:</span> <strong id="reviewName"></strong></p>
+    <p><span data-i18n="reviewEmail">Email:</span> <strong id="reviewEmail"></strong></p>
+    <p><span data-i18n="reviewCountry">Country:</span> <strong id="reviewCountry"></strong></p>
+  </div>
+
+  <div class="review-section">
+    <h3 data-i18n="reviewLearningPreferences">
+  Learning Preferences
+</h3>
+    <p><span data-i18n="reviewLanguage">Language:</span> <strong id="reviewLanguage"></strong></p>
+    <p><span data-i18n="reviewLevel">Current Level:</span> <strong id="reviewLevel"></strong></p>
+    <p><span data-i18n="reviewCoaching">Coaching:</span> <strong id="reviewCoaching"></strong></p>
+    <p><span data-i18n="reviewFrequency">Lessons per week:</span> <strong id="reviewFrequency"></strong></p>
+    <p><span data-i18n="reviewGoal">Learning Goal:</span> <strong id="reviewGoal"></strong></p>
+  </div>
+
+  <div class="review-section review-pricing">
+    <h3 data-i18n="reviewPricingBreakdown">
+  Your Pricing Breakdown
+</h3>
+    <p><span data-i18n="reviewCurrency">Currency:</span> <strong id="reviewCurrency"></strong></p>
+    <p><span data-i18n="reviewPricePerLesson">Price per lesson:</span> <strong id="reviewLessonPrice"></strong></p>
+    <p><span data-i18n="reviewFourWeekPackage">Four-week package:</span> <strong id="reviewPackagePrice"></strong></p>
+    <p><span data-i18n="reviewPricingType">Pricing type:</span> <strong id="reviewPricingType"></strong></p>
+  </div>
+
+  <p class="review-notice" data-i18n="reviewNotice">
+    Please note that estimated prices may be subject to final confirmation
+    by Sulan Language Academy.
+  </p>
+
+  <button
+    type="button"
+    id="editEnrollmentBtn"
+    class="signup-button"
+  >
+    ← <span data-i18n="reviewBackButton">Back & Edit</span>
+  </button>
+
+  <button
+  type="submit"
+  id="confirmEnrollmentBtn"
+  class="signup-button enrollment-submit"
+  data-i18n="reviewConfirmButton"
+>
+  Confirm & Submit Application
+</button>
+
+</div>
 
       </form>
 
