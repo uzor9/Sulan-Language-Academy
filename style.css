@@ -1308,6 +1308,7 @@ html, body {
   padding: 80px 20px;
 }
 
+
 .enroll-header {
   text-align: center;
   max-width: 700px;
@@ -1391,7 +1392,7 @@ html, body {
 .enrollment-success {
   display: none;
   text-align: center;
-  padding: 30px 10px;
+  padding: 45px 30px;
 }
 
 .enrollment-success.show {
@@ -1794,33 +1795,33 @@ body.dark-mode.enroll-page {
 }
 
   /* =========================
-   ENROLLMENT SUCCESS FIX
+   ENROLLMENT SUCCESS STYLING
 ========================= */
 
 .enrollment-success {
-  background: #ffffff;
-  color: #111827;
+  background: transparent;
+  color: inherit;
 }
 
 .enrollment-success h2 {
-  color: #111827 !important;
-}
-
-.enrollment-success p {
-  color: #4b5563 !important;
-}
-
-body.dark-mode .enrollment-success {
-  background: #ffffff;
   color: #111827;
 }
 
+.enrollment-success p {
+  color: #4b5563;
+}
+
+body.dark-mode .enrollment-success {
+  background: transparent;
+  color: #f9fafb;
+}
+
 body.dark-mode .enrollment-success h2 {
-  color: #111827 !important;
+  color: #f9fafb !important;
 }
 
 body.dark-mode .enrollment-success p {
-  color: #4b5563 !important;
+  color: #d1d5db !important;
 }
 
 @media (max-width: 768px) {
@@ -3126,4 +3127,390 @@ body.dark-mode .time-slot.selected {
   .review-section p strong {
     text-align: left;
   }
+}
+
+/* =================================
+   CHILDREN'S PROGRAMME PAGE
+================================= */
+
+/* Children's page navigation */
+
+.children-page nav {
+  position: relative;
+  z-index: 100;
+}
+
+.children-page nav ul li a {
+  text-decoration: none;
+}
+
+.children-page nav ul li a.active {
+  color: #0f766e;
+  font-weight: 700;
+}
+
+
+/* Children's hero section */
+
+.children-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 90px 8%;
+  background: #f0fdfa;
+  min-height: 520px;
+}
+
+.children-hero-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.children-eyebrow {
+  display: inline-block;
+  color: #0f766e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.children-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  color: #134e4a;
+  margin-bottom: 22px;
+}
+
+.children-hero p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+.children-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.children-hero-image {
+  flex: 1;
+  max-width: 480px;
+}
+
+.children-hero-image img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 28px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Children's introduction section */
+
+.children-intro {
+  padding: 85px 20px;
+  background: white;
+  text-align: center;
+}
+
+.children-intro-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.children-intro h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 42px);
+  color: #134e4a;
+  margin-bottom: 20px;
+}
+
+.children-intro p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #64748b;
+}
+
+
+/* Children's personalised learning section */
+
+.children-learning {
+  padding: 85px 8%;
+  background: #f8fafc;
+}
+
+.children-section-heading {
+  max-width: 750px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.children-section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 42px);
+  color: #134e4a;
+  margin-bottom: 18px;
+}
+
+.children-section-heading p {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.children-learning-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.children-learning-card {
+  background: white;
+  padding: 35px 28px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.children-learning-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
+}
+
+.children-learning-card h3 {
+  color: #0f766e;
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+
+.children-learning-card p {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+
+/* Children's languages section */
+
+.children-languages {
+  padding: 85px 8%;
+  background: white;
+}
+
+.children-languages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.children-language-card {
+  background: #f0fdfa;
+  padding: 35px 22px;
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid #ccfbf1;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.children-language-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(15, 118, 110, 0.12);
+}
+
+.children-language-card h3 {
+  color: #0f766e;
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+
+.children-language-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* Why choose Sulan section */
+
+.children-why {
+  padding: 85px 8%;
+  background: #f8fafc;
+}
+
+.children-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.children-why-card {
+  background: white;
+  padding: 35px 28px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease;
+}
+
+.children-why-card:hover {
+  transform: translateY(-6px);
+}
+
+.children-why-card h3 {
+  color: #0f766e;
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+
+.children-why-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* Children's call-to-action section */
+
+.children-cta {
+  padding: 85px 20px;
+  background: #134e4a;
+  text-align: center;
+}
+
+.children-cta-content {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.children-cta .children-eyebrow {
+  color: #99f6e4;
+}
+
+.children-cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 46px);
+  color: white;
+  margin-bottom: 20px;
+}
+
+.children-cta p {
+  color: #ccfbf1;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.children-cta .signup-button {
+  display: inline-block;
+  text-decoration: none;
+}
+
+
+/* Children's page responsive design */
+
+@media (max-width: 900px) {
+
+  .children-hero {
+    gap: 30px;
+    padding: 70px 5%;
+  }
+
+  .children-languages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .children-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 6%;
+  }
+
+  .children-hero-buttons {
+    justify-content: center;
+  }
+
+  .children-hero-image {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .children-hero-image img {
+    height: 280px;
+  }
+
+  .children-learning-grid,
+  .children-why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .children-languages-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+/* =========================
+   CHILDREN'S PAGE - DARK MODE
+========================= */
+
+body.dark-mode.children-page {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+body.dark-mode .children-hero,
+body.dark-mode .children-intro,
+body.dark-mode .children-learning,
+body.dark-mode .children-languages,
+body.dark-mode .children-why,
+body.dark-mode .children-cta {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+body.dark-mode .children-page h1,
+body.dark-mode .children-page h2,
+body.dark-mode .children-page h3 {
+  color: #f9fafb;
+}
+
+body.dark-mode .children-page p {
+  color: #d1d5db;
+}
+
+body.dark-mode .children-learning-card,
+body.dark-mode .children-language-card,
+body.dark-mode .children-why-card {
+  background-color: #1f2937;
+  color: #f9fafb;
+  border-color: #374151;
+}
+
+body.dark-mode .children-page nav {
+  background-color: #1f2937;
+}
+
+/* Compact booking card after successful submission */
+.enroll-card:has(#trialSuccess.show) {
+  min-height: auto;
+  height: auto;
+  padding: 25px 24px;
+}
+
+/* Success message spacing */
+.enrollment-success p {
+  max-width: 480px;
+  margin: 0 auto 25px;
+  line-height: 1.9;
 }

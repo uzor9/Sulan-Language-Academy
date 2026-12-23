@@ -5,6 +5,37 @@ const trialLanguage = document.getElementById("languageChoice");
 const params = new URLSearchParams(window.location.search);
 const selectedLanguage = params.get("language");
 
+
+// Detect children's bookings
+const isChildBooking = params.get("type") === "child";
+
+
+if (isChildBooking) {
+  document.querySelectorAll(".child-only").forEach(field => {
+    field.hidden = false;
+
+    field.querySelectorAll("input").forEach(input => {
+      input.required = true;
+    });
+  });
+
+  document.querySelectorAll(".adult-language-option").forEach(option => {
+  option.remove();
+});
+  document.querySelectorAll(".child-language-option").forEach(option => {
+    option.hidden = false;
+  });
+  document.querySelector('label[for="studentName"]').textContent = "Parent/Guardian Name";
+  document.getElementById("studentCountry").value = "Nigeria";
+  document.querySelector('label[for="studentEmail"]').textContent = "Parent/Guardian Email";
+  document.querySelector('label[for="languageChoice"]').textContent = "Which language would you like your child to learn?";
+  document.querySelector('label[for="currentLevel"]').textContent = "What is your child's current language level?";
+  document.querySelector(".trial-booking-header h2").textContent = "Choose a Convenient Lesson Time";
+  document.querySelector(".language-menu")?.setAttribute("hidden", "");
+}
+
+
+
 const dateLocales = {
   en: "en-US",
   es: "es-ES",

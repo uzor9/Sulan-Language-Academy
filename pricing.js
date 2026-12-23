@@ -43,7 +43,6 @@ try {
     }
   }
 
-  // Fetch fresh rates from Frankfurter
   const response = await fetch(
     "https://api.frankfurter.dev/v1/latest?base=EUR"
   );
@@ -60,7 +59,6 @@ try {
     ...manualRates
   };
 
-  // Cache the rates for 24 hours
   try {
   localStorage.setItem(
     cacheKey,

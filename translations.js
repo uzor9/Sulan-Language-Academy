@@ -354,7 +354,7 @@ chooseDateDescription: "Select an available date and choose a time that works fo
 bookMyFreeTrial: "Book My Free Trial",
 
 trialBookingReceived: "Trial Booking Received!",
-trialBookingThanks: "Thank you for booking a free trial with Sulan Language Academy. We'll review your booking and get back to you soon.",
+trialBookingThanks: "Thank you for booking a free trial with Sulan Language Academy. We'll review your booking and send a response to your email within one hour. Please keep your WhatsApp available as well, in case we need to contact you regarding your booking.",
 
 footerDescription: "Helping students become fluent and confident in English, Spanish, Portuguese, and French.",
 copyright: "© 2026 Sulan Language Academy. All rights reserved.",
@@ -740,7 +740,7 @@ bookMyFreeTrial: "Reservar mi clase de prueba gratuita",
 bookFreeTrial: "Reservar una clase de prueba gratuita",
 
 trialBookingReceived: "¡Reserva de clase de prueba recibida!",
-trialBookingThanks: "Gracias por reservar una clase de prueba gratuita con Sulan Language Academy. Revisaremos tu reserva y nos pondremos en contacto contigo pronto.",
+trialBookingThanks: "Gracias por reservar una clase de prueba gratuita con Sulan Language Academy. Revisaremos tu reserva y te enviaremos una respuesta por correo electrónico en el plazo de una hora. Por favor, mantén también tu WhatsApp disponible por si necesitamos ponernos en contacto contigo.",
 
 footerDescription: "Ayudamos a los estudiantes a desarrollar fluidez y confianza en inglés, español, portugués y francés.",
 copyright: "© 2026 Sulan Language Academy. Todos los derechos reservados.",
@@ -1126,7 +1126,7 @@ bookMyFreeTrial: "Agendar minha aula experimental gratuita",
 bookFreeTrial: "Agendar uma aula experimental gratuita",
 
 trialBookingReceived: "Agendamento da aula experimental recebido!",
-trialBookingThanks: "Obrigado por agendar uma aula experimental gratuita com a Sulan Language Academy. Vamos analisar seu agendamento e entraremos em contato em breve.",
+trialBookingThanks: "Obrigado por marcar uma aula experimental gratuita com a Sulan Language Academy. Vamos analisar a sua reserva e enviar uma resposta para o seu e-mail no prazo de uma hora. Por favor, mantenha também o WhatsApp disponível, caso precisemos de entrar em contacto consigo.",
 
 footerDescription: "Ajudamos alunos a desenvolver fluência e confiança em inglês, espanhol, português e francês.",
 copyright: "© 2026 Sulan Language Academy. Todos os direitos reservados.",
@@ -1513,7 +1513,7 @@ bookMyFreeTrial: "预约免费试听课",
 bookFreeTrial: "预约免费试听课",
 
 trialBookingReceived: "试听课预约已收到！",
-trialBookingThanks: "感谢您预约 Sulan Language Academy 的免费试听课。我们会审核您的预约并尽快与您联系。",
+trialBookingThanks: "感谢您预约 Sulan Language Academy 的免费试听课程。我们会审核您的预约，并在一小时内通过电子邮件回复您。请同时保持 WhatsApp 畅通，以便我们在需要时与您联系。",
 
 footerDescription: "帮助学生自信流利地使用英语、西班牙语、葡萄牙语和法语。",
 copyright: "© 2026 Sulan Language Academy。保留所有权利。",
@@ -1898,7 +1898,7 @@ bookMyFreeTrial: "Réserver mon cours d'essai gratuit",
 bookFreeTrial: "Réserver un cours d'essai gratuit",
 
 trialBookingReceived: "Réservation du cours d'essai reçue !",
-trialBookingThanks: "Merci d'avoir réservé un cours d'essai gratuit avec Sulan Language Academy. Nous examinerons votre réservation et vous contacterons bientôt.",
+trialBookingThanks: "Merci d'avoir réservé un cours d'essai gratuit avec Sulan Language Academy. Nous examinerons votre réservation et vous répondrons par e-mail dans un délai d'une heure. Veuillez également rester joignable sur WhatsApp au cas où nous aurions besoin de vous contacter.",
 
 footerDescription: "Nous aidons les étudiants à développer leur aisance et leur confiance en anglais, espagnol, portugais et français.",
 copyright: "© 2026 Sulan Language Academy. Tous droits réservés.",

@@ -22,6 +22,7 @@
   <ul id="navLinks">
     <li><a id="navHome" data-i18n="navHome" href="index.html">Home</a></li>
     <li><a id="navCourses" data-i18n="navCourses" href="courses.html">Courses</a></li>
+    <li><a href="children.html">For Kids</a></li>
     <li><a id="navAbout" data-i18n="navAbout" href="about.html">About</a></li>
     <li><a id="navContact" data-i18n="navContact" href="contact.html">Contact</a></li>
   </ul>
@@ -96,13 +97,51 @@
         </select>
       </div>
 
+
+<!-- Children's booking fields -->
+
+<div class="form-group child-only" hidden>
+  <label for="parentPhone">Parent/Guardian WhatsApp Number</label>
+  <input
+    type="tel"
+    id="parentPhone"
+    name="parentPhone"
+    placeholder="Enter WhatsApp number"
+  >
+</div>
+
+<div class="form-group child-only" hidden>
+  <label for="childName">Child's First Name</label>
+  <input
+    type="text"
+    id="childName"
+    name="childName"
+    placeholder="Enter child's first name"
+  >
+</div>
+
+<div class="form-group child-only" hidden>
+  <label for="childAge">Child's Age</label>
+  <input
+    type="number"
+    id="childAge"
+    name="childAge"
+    placeholder="Enter child's age"
+    min="3"
+    max="18"
+  >
+</div>
+
+
       <div class="form-group">
         <label for="languageChoice" data-i18n="languageToLearn">What language do you want to learn?</label>
         <select id="languageChoice" name="languageChoice" required>
           <option value="" data-i18n="selectLanguage">Select a language</option>
-          <option value="English" data-i18n="englishLanguage">English</option>
+          <option value="English" class="adult-language-option" data-i18n="englishLanguage">English</option>
           <option value="Spanish" data-i18n="spanishLanguage">Spanish</option>
           <option value="Portuguese" data-i18n="portugueseLanguage">Portuguese</option>
+          <option value="French" class="child-language-option" hidden>French</option>
+<option value="Chinese (Mandarin)" class="child-language-option" hidden>Chinese (Mandarin)</option>
         </select>
       </div>
 
