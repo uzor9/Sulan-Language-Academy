@@ -94,15 +94,15 @@ p {
 }
 
 .intro {
-  background: none;
-  color: #333;
-  font-size: 18px;
-  font-weight: 400;
-  font-family: 'Poppins', sans-serif;
-  text-align: center;
-  max-width: 800px;
-  margin: 60px auto;
-  padding: 20px;
+    color: #d1d5db;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    line-height: 1.8;
+    max-width: 760px;
+    margin: 45px auto 70px;
+    padding: 0 20px;
 }
 
 .button-container {
@@ -232,10 +232,6 @@ p {
   background-color: #1f2937;
 }
 
-.dark-mode .intro {
-  background-color: #1f2937;
-}
-
 .dark-mode .course-card {
   background-color: #1f2937;
   color: #f9fafb;
@@ -291,10 +287,6 @@ body.dark-mode nav {
 }
 
 body.dark-mode .hero {
-  background-color: #1f2937;
-}
-
-body.dark-mode .intro {
   background-color: #1f2937;
 }
 
@@ -474,8 +466,17 @@ nav a {
   transition: color 0.3s ease;
 }
 
+nav ul li a.active {
+  color: #0f766e;
+  font-weight: 700;
+}
+
 nav a:hover {
   color: #6ee7b7;
+}
+
+nav a.active {
+  color: #14b8a6;
 }
 
 #languageSwitcher {
@@ -668,12 +669,12 @@ html, body {
 /* ----------------------------- */
 
 .courses-hero {
-  background: linear-gradient(135deg, #207c7b, #0f766e);
-  color: white;
+  background: #111827;
+  color: #f9fafb;
   text-align: center;
-  padding: 80px 20px;
-  border-radius: 32px;
-  margin: 30px 15px;
+  padding: 90px 8% 70px;
+  margin: 0;
+  border-radius: 0;
 }
 
 .courses-hero h1 {
@@ -717,11 +718,12 @@ html, body {
 }
 
 .course-card {
-  background: white;
-  border-radius: 24px;
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 20px;
   padding: 30px;
   text-align: center;
-  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -731,32 +733,31 @@ html, body {
 }
 
 .course-icon {
-  width: 72px;
-  height: 72px;
+  width: auto;
+  height: auto;
   margin: 0 auto 20px;
-  border-radius: 18px;
-  background: #e6fffa;
-  color: #0f766e;
+  background: transparent;
+  color: #14b8a6;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 30px;
-  transition: transform 0.3s ease, background-color 0.3s ease;
+  font-size: 32px;
+  transition: transform 0.3s ease;
 }
 
 .course-card:hover .course-icon {
   transform: scale(1.08);
-  background-color: #ccfbf1;
+  background-color: transparent;
 }
 
 .course-card h3 {
-  color: #111827;
+  color: #f9fafb;
   margin-bottom: 15px;
 }
 
 .course-card p {
   background: none;
-  color: #4b5563;
+  color: #d1d5db;
   margin-bottom: 25px;
 }
 .courses-page h1,
@@ -953,10 +954,10 @@ html, body {
 }
 
 .contact-hero {
-  background: linear-gradient(135deg, #207c7b, #0f766e);
+ background: #1f2937;
   color: white;
   text-align: center;
-  padding: 80px 20px;
+  padding: 60px 20px;
   border-radius: 32px;
   margin: 30px 15px;
 }
@@ -1048,10 +1049,10 @@ html, body {
 }
 
 .about-hero {
-  background: linear-gradient(135deg, #207c7b, #0f766e);
+  background:#1f2937;
   color: white;
   text-align: center;
-  padding: 80px 20px;
+  padding: 60px 20px;
   border-radius: 32px;
   margin: 30px 15px;
 }
@@ -1075,7 +1076,7 @@ html, body {
   grid-template-columns: 1fr 1fr;
   gap: 40px;
   align-items: center;
-  padding: 40px 20px;
+padding: 20px 20px 40px;
 }
 
 .about-image img {
@@ -1170,6 +1171,11 @@ html, body {
 
 .trial-text .signup-button {
   display: inline-block;
+}
+.trial-card > .signup-button {
+  display: inline-block;
+  width: fit-content;
+  justify-self: start;
 }
 
 .trial-note {
@@ -1778,7 +1784,7 @@ body.dark-mode.enroll-page {
 
 .about-content-text-only .about-text {
   width: 100%;
-  max-width: 900px;
+  max-width: 800px;
   margin: 0 auto;
 }
 
@@ -2257,7 +2263,8 @@ body.dark-mode .enrollment-success p {
 .about-story-card {
   padding: 50px;
   border-radius: 25px;
-  background: rgba(15, 118, 110, 0.07);
+  background: #1f2937;
+  border: 1px solid #374151;
 }
 
 .about-story-card h2 {
@@ -3030,11 +3037,11 @@ body.dark-mode .time-slot.selected {
 }
 
 .review-section {
-  padding: 20px;
-  margin: 20px 0;
-  border-radius: 14px;
-  background: rgba(128, 128, 128, 0.08);
-  border: 1px solid rgba(128, 128, 128, 0.15);
+  padding: 0;
+  margin: 20px auto;
+  border-radius: 0;
+  background: transparent;
+  border: none;
 }
 
 .review-section h3 {
@@ -3513,4 +3520,49 @@ body.dark-mode .children-page nav {
   max-width: 480px;
   margin: 0 auto 25px;
   line-height: 1.9;
+}
+
+.children-hero .view-courses-button {
+  background-color: #0f766e !important;
+  color: #ffffff !important;
+  border: 2px solid #0f766e !important;
+}
+
+/* Courses page - permanent dark theme */
+body.courses-page.dark-mode .course-card {
+  background-color: #1f2937;
+  color: #f9fafb;
+  border: 1px solid #374151;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+body.courses-page.dark-mode .course-card h3 {
+  color: #ffffff;
+}
+
+body.courses-page.dark-mode .course-card p {
+  color: #d1d5db;
+}
+
+.about-cta .btn-primary {
+  display: inline-block;
+  background: #ffffff;
+  color: #0f766e;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.about-cta .btn-primary:hover {
+  background: #f97316;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+body.dark-mode nav a.active {
+  color: #14b8a6;
 }

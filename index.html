@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="style.css">
 </head> 
 
-<body class="home-page">
+<body class="home-page dark-mode">
   
   <nav>
   <a href="index.html" class="logo">SULAN LANGUAGE ACADEMY</a>
@@ -35,7 +35,7 @@
   <button id="menuBtn" class="menu-button">☰</button>
 
   <ul id="navLinks">
-    <li><a id="navHome" data-i18n="navHome" href="index.html">Home</a></li>
+    <a id="navHome" class="active" data-i18n="navHome" href="index.html">Home</a>
     <li><a id="navCourses" data-i18n="navCourses" href="courses.html">Courses</a></li>
     <li><a href="children.html">For Kids</a></li>
     <li><a id="navAbout" data-i18n="navAbout" href="about.html">About</a></li>
@@ -70,20 +70,19 @@
   <option value="zh">中文</option>
 </select>
 
-  <button id="darkModeBtn" class="dark-mode-button">🌙</button>
 </nav>
 
-<section class="hero reveal">
+<section class="reveal children-hero">
 
-  <div class="hero-text">
+  <div class="hero-text children-hero-content">
 
   <h1 id="heroTitle" data-i18n="heroTitle">
     Learn a Language You Can Actually Use.
   </h1>
 
-    <h2 id="heroSubtitle" data-i18n="heroSubtitle">
+    <p id="heroSubtitle" data-i18n="heroSubtitle">
       Personalized online coaching focused on real conversation, confidence, and practical communication.
-    </h2>
+    </p>
 
     <p class="hero-languages">
   English • Spanish • Portuguese • French
@@ -108,7 +107,7 @@
   </div>
 
 
-  <div class="hero-image">
+  <div class="hero-image children-hero-image">
 
     <img
       src="images/globe.jpg.jpeg"

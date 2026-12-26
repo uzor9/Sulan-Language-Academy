@@ -81,36 +81,6 @@ function revealOnScroll() {
 
 window.addEventListener("scroll", revealOnScroll);
 revealOnScroll();
-// -------------------------
-// Dark Mode
-// -------------------------
-
-const darkModeBtn = document.getElementById("darkModeBtn");
-
-if (darkModeBtn) {
-
-  const savedTheme = localStorage.getItem("theme");
-
-  if (savedTheme === "dark") {
-    document.body.classList.add("dark-mode");
-    darkModeBtn.textContent = "☀️";
-  }
-
-  darkModeBtn.addEventListener("click", function () {
-
-    document.body.classList.toggle("dark-mode");
-
-    if (document.body.classList.contains("dark-mode")) {
-      darkModeBtn.textContent = "☀️";
-      localStorage.setItem("theme", "dark");
-    } else {
-      darkModeBtn.textContent = "🌙";
-      localStorage.setItem("theme", "light");
-    }
-
-  });
-
-}
 
 // =========================
 // LANGUAGE TRANSLATION
