@@ -25,12 +25,14 @@ const SULAN_PRICING = {
     Belgium: "EUR",
     Spain: "EUR",
     China: "CNY",
+    Angola: "AOA",
     Mozambique: "MZN"
   },
 
   // Manual lesson prices for specific countries
   regionalPrices: {
   Nigeria: 10000,
+  Angola: 7000,
   Mozambique: 600
 },
 
@@ -41,6 +43,7 @@ const SULAN_PRICING = {
   // Add rates here for currencies Frankfurter does not support
   manualExchangeRates: {
     NGN: null,
+    AOA: null,
     MZN: null
   }
 };

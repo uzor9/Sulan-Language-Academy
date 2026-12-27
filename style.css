@@ -3566,3 +3566,15 @@ body.courses-page.dark-mode .course-card p {
 body.dark-mode nav a.active {
   color: #14b8a6;
 }
+
+/* Enrollment learning goal textarea */
+#learningGoal {
+  background-color: #111827;
+  color: #f9fafb;
+  border: 1px solid #374151;
+}
+
+#learningGoal::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
