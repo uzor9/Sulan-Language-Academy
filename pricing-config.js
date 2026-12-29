@@ -26,14 +26,16 @@ const SULAN_PRICING = {
     Spain: "EUR",
     China: "CNY",
     Angola: "AOA",
-    Mozambique: "MZN"
+    Mozambique: "MZN",
+    Panama: "USD",
   },
 
   // Manual lesson prices for specific countries
   regionalPrices: {
   Nigeria: 10000,
   Angola: 7000,
-  Mozambique: 600
+  Mozambique: 600,
+  Panama: 11,
 },
 
   // Manual lesson prices for specific currencies
